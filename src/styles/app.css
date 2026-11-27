@@ -4755,3 +4755,77 @@ textarea {
     flex-wrap: wrap;
   }
 }
+
+/* En-tête à cinq entrées (Carte, Calendrier, Trails, Ma saison, compte) : tient sur une ligne
+   sur tous les téléphones. */
+@media (max-width: 440px) {
+  .app-header {
+    gap: 4px;
+    padding: 0 6px 0 10px;
+  }
+
+  .brand-wordmark {
+    height: 36px;
+  }
+
+  .app-nav {
+    flex: 1;
+    min-width: 0;
+    gap: 0;
+    justify-content: space-evenly;
+  }
+
+  .app-nav a {
+    padding: 0 5px;
+    font-size: 13.5px;
+  }
+
+  .app-nav a.active::after {
+    left: 5px;
+    right: 5px;
+  }
+
+  .app-nav .badge {
+    margin-left: 3px;
+  }
+
+  .account-link {
+    flex: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand-wordmark {
+    height: 30px;
+  }
+
+  .app-nav a {
+    padding: 0 3px;
+    font-size: 12.5px;
+  }
+
+  .app-nav a.active::after {
+    left: 3px;
+    right: 3px;
+  }
+}
+
+@media (max-width: 440px) {
+  .app-header .account-link {
+    padding: 6px;
+  }
+}
+
+@media (max-width: 360px) {
+  .app-header .account-link {
+    padding: 4px 2px;
+  }
+
+  .app-nav .badge {
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    margin-left: 2px;
+    font-size: 10px;
+  }
+}

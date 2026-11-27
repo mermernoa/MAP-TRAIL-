@@ -67,6 +67,9 @@ function Header() {
         <NavLink to="/a-la-une" className="nav-optional">
           À la une
         </NavLink>
+        <NavLink to="/trails/" className={({ isActive }) => (isActive || window.location.pathname.startsWith('/trails') ? 'active' : '')}>
+          Trails
+        </NavLink>
         <NavLink to="/ma-saison">
           Ma saison
           {count > 0 && <span className="badge">{count}</span>}
