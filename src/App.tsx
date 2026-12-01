@@ -74,10 +74,20 @@ function Header() {
     if (!menuOpen) return;
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMenuOpen(false);
     window.addEventListener('keydown', onKey);
+    // Page figée derrière le menu, y compris sur iPhone (où « overflow: hidden » ne suffit pas) :
+    // on fixe le corps de page à sa position, puis on la rend à la fermeture.
+    const y = window.scrollY;
+    const body = document.body.style;
+    const before = { position: body.position, top: body.top, width: body.width };
     document.body.classList.add('menu-open');
+    body.position = 'fixed';
+    body.top = `-${y}px`;
+    body.width = '100%';
     return () => {
       window.removeEventListener('keydown', onKey);
       document.body.classList.remove('menu-open');
+      Object.assign(body, before);
+      window.scrollTo(0, y);
     };
   }, [menuOpen]);
   const trailsActive = pathname.startsWith('/trails');
@@ -119,11 +129,19 @@ function Header() {
         aria-label={menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
         onClick={() => setMenuOpen((v) => !v)}
       >
-        {menuOpen ? <CloseIcon size={24} /> : <MenuIcon size={24} />}
-        {!menuOpen && count > 0 && <span className="menu-toggle-dot" aria-hidden="true" />}
+        <MenuIcon size={24} />
+        {count > 0 && <span className="menu-toggle-dot" aria-hidden="true" />}
       </button>
       {menuOpen && (
-        <nav id="mobile-menu" className="mobile-menu" aria-label="Menu">
+        <nav id="mobile-menu" className="mobile-menu" aria-label="Menu" role="dialog" aria-modal="true">
+          <div className="mobile-menu-top">
+            <Link to="/" className="brand" aria-label="Take Ton Trail, accueil" onClick={() => setMenuOpen(false)}>
+              <img className="brand-wordmark" src="brand/wordmark.webp" alt="" width={74} height={48} />
+            </Link>
+            <button type="button" className="mobile-menu-close" aria-label="Fermer le menu" onClick={() => setMenuOpen(false)} autoFocus>
+              <CloseIcon size={24} />
+            </button>
+          </div>
           <ul>
             {MOBILE_LINKS.map((l, i) => (
               <li key={l.to} style={{ '--i': i } as React.CSSProperties}>

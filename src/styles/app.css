@@ -4902,15 +4902,17 @@ textarea {
     box-shadow: 2px 2px 0 #ffffff;
   }
 
+  /* Le menu couvre tout l'écran, en-tête compris : il a sa propre barre (logo + croix). */
   .mobile-menu {
     position: fixed;
-    inset: var(--header-h) 0 0;
-    z-index: 40;
+    inset: 0;
+    z-index: 100;
     display: flex;
     flex-direction: column;
-    gap: 18px;
-    padding: 18px 20px calc(24px + env(safe-area-inset-bottom));
+    gap: 14px;
+    padding: 0 20px calc(24px + env(safe-area-inset-bottom));
     overflow-y: auto;
+    overscroll-behavior: contain;
     background: radial-gradient(120% 70% at 85% 0%, #22205a 0%, #071c3f 60%);
     color: #ffffff;
     animation: menu-in 0.22s ease-out;
@@ -5017,5 +5019,37 @@ textarea {
   .mobile-menu,
   .mobile-menu li {
     animation: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .mobile-menu-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: var(--header-h);
+    margin: 0 -12px 0 -6px;
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .mobile-menu-close {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border: 2px solid #fe66c4;
+    border-radius: 12px;
+    background: #fe66c4;
+    color: #071c3f;
+    box-shadow: 2px 2px 0 #ffffff;
+  }
+
+  body.menu-open {
+    overflow: hidden;
+    touch-action: none;
+  }
+
+  body.menu-open .mobile-menu {
+    touch-action: pan-y;
   }
 }
