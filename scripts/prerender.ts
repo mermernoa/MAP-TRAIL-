@@ -137,7 +137,7 @@ const depLink = (e: RaceEvent) => {
 };
 
 const NAV = `<nav><a href="./">Accueil</a> · <a href="carte">Carte</a> · <a href="calendrier">Calendrier</a> · <a href="a-la-une">À la une</a> · <a href="ma-saison">Ma saison</a></nav>`;
-const FOOT = `<footer><p><a href="trails/">Trails par région, ville, format et mois</a> · <a href="a-propos">À propos</a> · <a href="contact">Contact</a> · <a href="proposer-une-course">Proposer une course</a> · <a href="organisateurs">Organisateurs</a> · <a href="mentions-legales">Mentions légales</a> · <a href="confidentialite">Confidentialité</a></p></footer>`;
+const FOOT = `<footer><p><a href="trails/">Par lieu et format</a> · <a href="a-propos">À propos</a> · <a href="contact">Contact</a> · <a href="proposer-une-course">Proposer une course</a> · <a href="organisateurs">Organisateurs</a> · <a href="mentions-legales">Mentions légales</a> · <a href="confidentialite">Confidentialité</a></p></footer>`;
 const MASSIF_LINKS = `<h2>Par massif</h2><ul>${MASSIFS.map((m) => `<li><a href="massif/${m.slug}">${esc(m.name)}</a></li>`).join('')}</ul>`;
 const COLLECTION_LINKS = `<h2>Par envie</h2><ul>${COLLECTIONS.map((c) => `<li><a href="collection/${c.slug}">${esc(c.title)}</a> : ${esc(c.tagline)}</li>`).join('')}</ul>`;
 
@@ -337,7 +337,7 @@ function raceBreadcrumb(e: RaceEvent): object {
   const dep = departementOf(e);
   const items = [
     { name: 'Accueil', item: `${SITE_URL}/` },
-    { name: 'Trails', item: `${SITE_URL}/trails/` },
+    { name: 'Par lieu et format', item: `${SITE_URL}/trails/` },
     ...(dep ? [{ name: `Trail ${dep.inName}`, item: `${SITE_URL}/trails/${dep.slug}` }] : []),
     { name: e.name, item: `${SITE_URL}/course/${e.id}` },
   ];

@@ -130,7 +130,7 @@ function metaDescription(
   return out;
 }
 const HOME: PageLink = { label: 'Accueil', path: '' };
-const INDEX: PageLink = { label: 'Trails', path: 'trails/' };
+const INDEX: PageLink = { label: 'Par lieu et format', path: 'trails/' };
 const seedOf = (s: string) => [...s].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 997, 7);
 
 const byDate = (a: TrailItem, b: TrailItem) => firstDay(a).localeCompare(firstDay(b)) || b.event.popularity - a.event.popularity;

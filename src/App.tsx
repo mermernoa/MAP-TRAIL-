@@ -56,7 +56,7 @@ const MOBILE_LINKS = [
   { to: '/carte', label: 'Carte', hint: 'Toutes les courses, en relief et en 3D' },
   { to: '/calendrier', label: 'Calendrier', hint: 'Mois par mois, avec les inscriptions' },
   { to: '/a-la-une', label: 'À la une', hint: 'Coups de projecteur et ce week-end' },
-  { to: '/trails/', label: 'Trails', hint: 'Par région, ville, format, mois' },
+  { to: '/trails/', label: 'Par lieu et format', hint: 'Ville, département, région, format, mois' },
   { to: '/ma-saison', label: 'Ma saison', hint: 'Tes objectifs et tes dates clés' },
 ];
 
@@ -104,7 +104,7 @@ function Header() {
           À la une
         </NavLink>
         <NavLink to="/trails/" className={({ isActive }) => (isActive || trailsActive ? 'active' : '')}>
-          Trails
+          Par lieu et format
         </NavLink>
         <NavLink to="/ma-saison">
           Ma saison
