@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { BrowserRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { ErrorBoundary } from './components/ErrorBoundary';
-import { UserIcon } from './components/Icons';
+import { CloseIcon, MenuIcon, UserIcon } from './components/Icons';
 import { LoadingGauge } from './components/LoadingGauge';
 import { SiteFooter } from './components/SiteFooter';
 import { AccountPage } from './pages/AccountPage';
@@ -50,13 +50,39 @@ function useOverHero(active: boolean) {
   return over;
 }
 
+/** Entrées du menu « burger » sur téléphone, avec une ligne d'explication chacune. */
+const MOBILE_LINKS = [
+  { to: '/', label: 'Accueil', hint: 'Trouve ta prochaine course' },
+  { to: '/carte', label: 'Carte', hint: 'Toutes les courses, en relief et en 3D' },
+  { to: '/calendrier', label: 'Calendrier', hint: 'Mois par mois, avec les inscriptions' },
+  { to: '/a-la-une', label: 'À la une', hint: 'Coups de projecteur et ce week-end' },
+  { to: '/trails/', label: 'Trails', hint: 'Par région, ville, format, mois' },
+  { to: '/ma-saison', label: 'Ma saison', hint: 'Tes objectifs et tes dates clés' },
+];
+
 function Header() {
   const count = useSeasonStore((s) => s.entries.length);
   const user = useAccount((s) => s.user);
   const { pathname } = useLocation();
   const overHero = useOverHero(pathname === '/');
+  const [menuOpen, setMenuOpen] = useState(false);
+  // Le menu se referme à chaque changement de page.
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [pathname]);
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMenuOpen(false);
+    window.addEventListener('keydown', onKey);
+    document.body.classList.add('menu-open');
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.body.classList.remove('menu-open');
+    };
+  }, [menuOpen]);
+  const trailsActive = pathname.startsWith('/trails');
   return (
-    <header className={`app-header ${overHero ? 'is-over-hero' : ''}`}>
+    <header className={`app-header ${overHero && !menuOpen ? 'is-over-hero' : ''} ${menuOpen ? 'is-menu-open' : ''}`}>
       <Link to="/" className="brand" aria-label="Take Ton Trail, accueil">
         <img className="brand-wordmark" src="brand/wordmark.webp" alt="" width={74} height={48} />
         <span className="brand-name">Take Ton Trail</span>
@@ -67,7 +93,7 @@ function Header() {
         <NavLink to="/a-la-une" className="nav-optional">
           À la une
         </NavLink>
-        <NavLink to="/trails/" className={({ isActive }) => (isActive || window.location.pathname.startsWith('/trails') ? 'active' : '')}>
+        <NavLink to="/trails/" className={({ isActive }) => (isActive || trailsActive ? 'active' : '')}>
           Trails
         </NavLink>
         <NavLink to="/ma-saison">
@@ -85,6 +111,38 @@ function Header() {
         )}
         <span className="account-link-label">{user ? user.name || 'Mon compte' : 'Mon compte'}</span>
       </NavLink>
+      <button
+        type="button"
+        className="menu-toggle"
+        aria-expanded={menuOpen}
+        aria-controls="mobile-menu"
+        aria-label={menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
+        onClick={() => setMenuOpen((v) => !v)}
+      >
+        {menuOpen ? <CloseIcon size={24} /> : <MenuIcon size={24} />}
+        {!menuOpen && count > 0 && <span className="menu-toggle-dot" aria-hidden="true" />}
+      </button>
+      {menuOpen && (
+        <nav id="mobile-menu" className="mobile-menu" aria-label="Menu">
+          <ul>
+            {MOBILE_LINKS.map((l, i) => (
+              <li key={l.to} style={{ '--i': i } as React.CSSProperties}>
+                <NavLink to={l.to} className={({ isActive }) => (isActive || (l.to === '/trails/' && trailsActive) ? 'active' : '')} end={l.to === '/'}>
+                  <span className="mobile-menu-label">
+                    {l.label}
+                    {l.to === '/ma-saison' && count > 0 && <span className="badge">{count}</span>}
+                  </span>
+                  <span className="mobile-menu-hint">{l.hint}</span>
+                </NavLink>
+              </li>
+            ))}
+          </ul>
+          <NavLink to="/compte" className="mobile-menu-account">
+            <UserIcon size={18} />
+            {user ? user.name || 'Mon compte' : 'Mon compte'}
+          </NavLink>
+        </nav>
+      )}
     </header>
   );
 }
