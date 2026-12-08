@@ -1,7 +1,7 @@
-import { lazy, Suspense, useEffect, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { BrowserRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { ErrorBoundary } from './components/ErrorBoundary';
-import { CloseIcon, MenuIcon, UserIcon } from './components/Icons';
+import { CloseIcon, MenuIcon, SearchIcon, UserIcon } from './components/Icons';
 import { LoadingGauge } from './components/LoadingGauge';
 import { SiteFooter } from './components/SiteFooter';
 import { AccountPage } from './pages/AccountPage';
@@ -33,6 +33,9 @@ const ReportPage = lazy(() => import('./pages/MessagePages').then((m) => ({ defa
 const OrganizersPage = lazy(() => import('./pages/InfoPages').then((m) => ({ default: m.OrganizersPage })));
 // Pages Trails (régions, villes, formats…) : chargées à la demande, comme l'espace admin.
 const TrailsPage = lazy(() => import('./pages/TrailsPage').then((m) => ({ default: m.TrailsPage })));
+// Recherche de l'en-tête : chargée au premier survol de la loupe ou à l'ouverture.
+const loadSiteSearch = () => import('./components/SiteSearch');
+const SiteSearch = lazy(loadSiteSearch);
 
 /** Sur l'accueil, l'en-tête se fond dans la nuit du décor tant qu'on ne l'a pas quitté. */
 function useOverHero(active: boolean) {
@@ -60,22 +63,16 @@ const MOBILE_LINKS = [
   { to: '/ma-saison', label: 'Ma saison', hint: 'Tes objectifs et tes dates clés' },
 ];
 
-function Header() {
-  const count = useSeasonStore((s) => s.entries.length);
-  const user = useAccount((s) => s.user);
-  const { pathname } = useLocation();
-  const overHero = useOverHero(pathname === '/');
-  const [menuOpen, setMenuOpen] = useState(false);
-  // Le menu se referme à chaque changement de page.
+/**
+ * Page figée derrière un panneau plein écran (menu, recherche), y compris sur iPhone (où
+ * « overflow: hidden » ne suffit pas) : on fixe le corps de page à sa position, puis on la rend
+ * à la fermeture. Échap ferme le panneau.
+ */
+function usePageLock(open: boolean, close: () => void) {
   useEffect(() => {
-    setMenuOpen(false);
-  }, [pathname]);
-  useEffect(() => {
-    if (!menuOpen) return;
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setMenuOpen(false);
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close();
     window.addEventListener('keydown', onKey);
-    // Page figée derrière le menu, y compris sur iPhone (où « overflow: hidden » ne suffit pas) :
-    // on fixe le corps de page à sa position, puis on la rend à la fermeture.
     const y = window.scrollY;
     const body = document.body.style;
     const before = { position: body.position, top: body.top, width: body.width };
@@ -89,7 +86,40 @@ function Header() {
       Object.assign(body, before);
       window.scrollTo(0, y);
     };
-  }, [menuOpen]);
+  }, [open, close]);
+}
+
+const closeNothing = () => {};
+
+function Header() {
+  const count = useSeasonStore((s) => s.entries.length);
+  const user = useAccount((s) => s.user);
+  const { pathname } = useLocation();
+  const overHero = useOverHero(pathname === '/');
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
+  const closeSearch = useCallback(() => setSearchOpen(false), []);
+  // Menu et recherche se referment à chaque changement de page.
+  useEffect(() => {
+    setMenuOpen(false);
+    setSearchOpen(false);
+  }, [pathname]);
+  usePageLock(menuOpen || searchOpen, searchOpen ? closeSearch : menuOpen ? closeMenu : closeNothing);
+  // Raccourcis clavier : « / » ou Ctrl+K (⌘K sur Mac) ouvrent la recherche.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      const typing = !!target && (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName));
+      if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && !typing)) {
+        e.preventDefault();
+        setMenuOpen(false);
+        setSearchOpen(true);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
   const trailsActive = pathname.startsWith('/trails');
   return (
     <header className={`app-header ${overHero && !menuOpen ? 'is-over-hero' : ''} ${menuOpen ? 'is-menu-open' : ''}`}>
@@ -111,6 +141,21 @@ function Header() {
           {count > 0 && <span className="badge">{count}</span>}
         </NavLink>
       </nav>
+      <button
+        type="button"
+        className="search-toggle"
+        aria-label="Rechercher (raccourci : /)"
+        aria-haspopup="dialog"
+        onClick={() => {
+          setMenuOpen(false);
+          setSearchOpen(true);
+        }}
+        onPointerEnter={loadSiteSearch}
+        onFocus={loadSiteSearch}
+      >
+        <SearchIcon size={20} />
+        <span className="search-toggle-label">Rechercher</span>
+      </button>
       <NavLink to="/compte" className="account-link" aria-label={user ? `Mon compte (${user.name || user.email})` : 'Mon compte'}>
         {user ? (
           <span className="account-avatar is-small" aria-hidden="true">
@@ -160,6 +205,11 @@ function Header() {
             {user ? user.name || 'Mon compte' : 'Mon compte'}
           </NavLink>
         </nav>
+      )}
+      {searchOpen && (
+        <Suspense fallback={null}>
+          <SiteSearch onClose={closeSearch} />
+        </Suspense>
       )}
     </header>
   );
