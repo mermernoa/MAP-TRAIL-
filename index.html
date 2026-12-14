@@ -19,7 +19,50 @@
       .prerender figure { margin: 0 0 16px; }
       .prerender img { display: block; max-width: 100%; height: auto; border-radius: 12px; }
       .prerender figcaption { font-size: 12px; opacity: .7; }
+      @media (prefers-color-scheme: dark) {
+        .prerender { color: #ffffff; }
+        .prerender a { color: #ff8fd3; }
+      }
     </style>
+    <script>
+      /*
+       * Garde-fou de démarrage. Si le site n'a pas démarré au bout de 9 s (fichier du site introuvable
+       * juste après une mise en ligne, navigateur trop ancien, extension qui bloque…), la page se recharge
+       * une fois toute seule ; si ça ne suffit pas, un bandeau l'explique, avec le détail de l'erreur.
+       */
+      (function () {
+        var errors = [];
+        addEventListener('error', function (e) {
+          var t = e.target;
+          if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) errors.push('Fichier introuvable : ' + (t.src || t.href));
+          else if (e.message) errors.push(e.message + (e.filename ? ' (' + e.filename.split('/').pop() + ':' + e.lineno + ')' : ''));
+        }, true);
+        addEventListener('unhandledrejection', function (e) {
+          var r = e.reason;
+          errors.push(String((r && r.message) || r));
+        });
+        setTimeout(function () {
+          if (window.__tttStarted) return;
+          try {
+            if (!sessionStorage.getItem('ttt-relance')) {
+              sessionStorage.setItem('ttt-relance', '1');
+              location.reload();
+              return;
+            }
+          } catch (_) {}
+          var box = document.createElement('div');
+          box.setAttribute('role', 'alert');
+          box.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;padding:16px 18px;border:2px solid #071c3f;border-radius:16px;background:#fff;color:#071c3f;box-shadow:4px 5px 0 #fe66c4;font:15px/1.45 Tahoma,Verdana,sans-serif';
+          box.innerHTML = '<strong style="font-size:18px">Le site n’a pas pu démarrer</strong><p style="margin:6px 0 10px">Les liens ci-dessus restent utilisables. Recharge la page ; si le problème revient, envoie-nous le détail ci-dessous à taketontrail@gmail.com.</p><button type="button" style="padding:9px 16px;border:2px solid #071c3f;border-radius:10px;background:#fe66c4;color:#071c3f;font:inherit;font-weight:700;cursor:pointer">Recharger la page</button><details style="margin-top:10px"><summary>Détail technique</summary><pre style="white-space:pre-wrap;font-size:12px;margin:6px 0 0"></pre></details>';
+          box.querySelector('pre').textContent = (errors.length ? errors.join('\n') : 'Aucune erreur signalée : le démarrage n’a pas abouti.') + '\n' + navigator.userAgent;
+          box.querySelector('button').onclick = function () {
+            try { sessionStorage.removeItem('ttt-relance'); } catch (_) {}
+            location.reload();
+          };
+          document.body.appendChild(box);
+        }, 9000);
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

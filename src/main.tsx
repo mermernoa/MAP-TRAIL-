@@ -7,6 +7,14 @@ import './styles/home.css';
 import { App } from './App';
 import { upgradeHashUrl } from './lib/base';
 
+// Le site a démarré : le garde-fou d'index.html ne rechargera pas la page.
+(window as unknown as { __tttStarted?: boolean }).__tttStarted = true;
+try {
+  sessionStorage.removeItem('ttt-relance');
+} catch {
+  /* stockage indisponible */
+}
+
 // Anciennes adresses en « #/… » : converties avant le démarrage du routeur.
 upgradeHashUrl();
 
