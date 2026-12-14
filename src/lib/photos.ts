@@ -61,6 +61,19 @@ const MASSIF_PHOTOS = new Set([
 ]);
 export const MASSIF_PHOTO_CREDIT = 'Take Ton Trail';
 
+/** Collections dont la photo est fournie avec le site, à la place d'une photo de course. */
+const COLLECTION_PHOTOS: Record<string, string> = {
+  // La rue illuminée de la carte postale de décembre : Noël, vin chaud et Saint-Sylvestre.
+  'trails-de-fin-d-annee': 'mois/12.webp',
+};
+
+/** Photo d'une collection : celle fournie avec le site, sinon la meilleure photo de course créditée. */
+export function collectionCover(slug: string, events: RaceEvent[], skip: Set<string> = new Set()): Photo | null {
+  const src = COLLECTION_PHOTOS[slug];
+  if (src && events[0]) return { src, credit: MASSIF_PHOTO_CREDIT, event: events[0], chosen: true };
+  return coverPhoto(events, skip);
+}
+
 /**
  * Photo d'un massif : celle choisie dans l'espace admin, sinon la photo de
  * paysage fournie avec le site, sinon la meilleure photo de course créditée.

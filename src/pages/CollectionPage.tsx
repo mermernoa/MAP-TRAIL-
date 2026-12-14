@@ -7,7 +7,7 @@ import { RidgeProfile } from '../components/RidgeProfile';
 import { type CollectionItem, collectionBySlug, collectionItems } from '../lib/collections';
 import { monthLabel, parseYMD } from '../lib/dates';
 import { useParallax, useReveal } from '../lib/motion';
-import { coverPhoto } from '../lib/photos';
+import { collectionCover } from '../lib/photos';
 import { useAllRaces } from '../store/races';
 import { useToday } from '../store/useToday';
 import { collectionTitle } from '../lib/seoTitles';
@@ -24,7 +24,7 @@ export function CollectionPage() {
   const [shown, setShown] = useState(PAGE);
   const items = useMemo(() => (collection ? collectionItems(collection, events, today) : []), [collection, events, today]);
   const [photoFailed, setPhotoFailed] = useState(false);
-  const cover = useMemo(() => coverPhoto(items.map((i) => i.event)), [items]);
+  const cover = useMemo(() => (collection ? collectionCover(collection.slug, items.map((i) => i.event)) : null), [collection, items]);
   const photo = photoFailed ? null : cover;
   const others = useCollectionEntries(events, today).filter((e) => e.collection.slug !== slug);
   const heroRef = useParallax<HTMLElement>(0.35);
@@ -89,7 +89,7 @@ export function CollectionPage() {
             {eventsWord(items.length)} à venir
           </p>
         </div>
-        {photo && <PhotoCredit credit={`${photo.credit}, ${photo.event.name}`} src={photo.src} className="race-hero-credit" />}
+        {photo && !photo.chosen && <PhotoCredit credit={`${photo.credit}, ${photo.event.name}`} src={photo.src} className="race-hero-credit" />}
       </header>
 
       <div ref={bodyRef} className="collection-body">

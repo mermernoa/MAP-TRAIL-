@@ -4,7 +4,7 @@ import type { RaceEvent } from '../data/types';
 import { type Collection, COLLECTIONS, collectionItems } from '../lib/collections';
 import { MONTH_SHORT, parseYMD } from '../lib/dates';
 import { type Massif, MASSIFS, massifEvents } from '../lib/massifs';
-import { coverPhoto, MASSIF_PHOTO_CREDIT, massifCover, type Photo } from '../lib/photos';
+import { collectionCover, MASSIF_PHOTO_CREDIT, massifCover, type Photo } from '../lib/photos';
 import { useSiteSettings } from '../store/siteSettings';
 import { RidgeProfile } from './RidgeProfile';
 import { eventsWord } from '../lib/words';
@@ -25,7 +25,8 @@ export function useCollectionEntries(events: RaceEvent[], today: string, minCoun
     for (const collection of COLLECTIONS) {
       const items = collectionItems(collection, events, today);
       if (items.length < minCount) continue;
-      const photo = coverPhoto(
+      const photo = collectionCover(
+        collection.slug,
         items.map((i) => i.event),
         used,
       );
@@ -71,7 +72,7 @@ function Poster({ entry: { collection, count, photo }, index }: { entry: Collect
         <span className="poster-title">{collection.title}</span>
         <span className="poster-tagline">{collection.tagline}</span>
       </Link>
-      {shown && (
+      {shown && shown.credit !== MASSIF_PHOTO_CREDIT && (
         <a className="poster-credit" href={shown.src} target="_blank" rel="noreferrer">
           Photo : {shown.credit}
         </a>
