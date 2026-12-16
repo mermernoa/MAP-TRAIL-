@@ -1,9 +1,9 @@
 # Rapport d’import de la base des courses
 
-Import du 16/12/2026 11:17:09 depuis export CSV de la feuille.
+Import du 16/12/2026 11:21:50 depuis export CSV de la feuille.
 
-- 4758 lignes lues, 3182 publiées (statuts Validé, Prêt, En ligne), non publiées : 1576 « À vérifier ».
-- 1275 événements et 3182 parcours sur le site.
+- 4758 lignes lues, 4577 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier ».
+- 1797 événements et 4577 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
 - 530 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 411 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
@@ -11,7 +11,7 @@ Import du 16/12/2026 11:17:09 depuis export CSV de la feuille.
 
 Aucune.
 
-## À vérifier (55)
+## À vérifier (60)
 
 - **EVT001** La Foulée des Monts d'Ain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT002** Val'Oween Trail : Photo : vignette de recherche Google, à remplacer par le lien de l’image d’origine (photo ignorée).
@@ -67,6 +67,11 @@ Aucune.
 - **EVT1004** Trail Saint Roch de Caveirac : Dates étalées sur 98 jours (du 16/01/2027 au 24/04/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT1006** Trail du Château de Beaumesnil : Dates étalées sur 151 jours (du 20/01/2027 au 20/06/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT1266** La TransPyreneA - 100% Basque : Dates étalées sur 17 jours (du 01/08/2027 au 18/08/2027) : date de fin ou dates des parcours à vérifier.
+- **EVT1343** Trail de l'Antenne de Mayet : Photo : le lien ouvre une page web, pas une image (photo ignorée).
+- **EVT1344** LB Trail Urbain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
+- **EVT1832** Tiger Balm Ultra 01 : Dates étalées sur 29 jours (du 11/06/2027 au 10/07/2027) : date de fin ou dates des parcours à vérifier.
+- **EVT1858** Baie du Mont-Saint-Michel by UTMB : Dates étalées sur 32 jours (du 15/09/2027 au 17/10/2027) : date de fin ou dates des parcours à vérifier.
+- **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 
 ## Dates à confirmer déplacées (411)
