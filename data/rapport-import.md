@@ -1,17 +1,17 @@
 # Rapport d’import de la base des courses
 
-Import du 17/12/2026 12:38:11 depuis export CSV de la feuille.
+Import du 17/12/2026 19:51:09 depuis export CSV de la feuille.
 
-- 4761 lignes lues, 4580 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier ».
-- 1798 événements et 4580 parcours sur le site.
+- 4762 lignes lues, 4581 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier ».
+- 1798 événements et 4581 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 530 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 411 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 529 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 410 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
 Aucune.
 
-## À vérifier (60)
+## À vérifier (59)
 
 - **EVT001** La Foulée des Monts d'Ain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT002** Val'Oween Trail : Photo : vignette de recherche Google, à remplacer par le lien de l’image d’origine (photo ignorée).
@@ -60,7 +60,6 @@ Aucune.
 - **EVT114** Sainté trail urbain : Photo : vignette de recherche Google, à remplacer par le lien de l’image d’origine (photo ignorée).
 - **EVT115** Trail des jambes Allaire : Photo : vignette de recherche Google, à remplacer par le lien de l’image d’origine (photo ignorée).
 - **EVT124** Urban Trail d'Amplepuis : Dates étalées sur 61 jours (du 31/10/2026 au 31/12/2026) : date de fin ou dates des parcours à vérifier.
-- **EVT790** Grand Raid Kiprun 3 Vallées Moûtiers : Dates étalées sur 181 jours (du 31/01/2027 au 31/07/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT819** Open Fast Hiking : Dates étalées sur 91 jours (du 06/02/2027 au 08/05/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT824** Trail Glazig : Dates étalées sur 151 jours (du 06/02/2027 au 07/07/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT835** Lautrec Trail Nocturne : Dates étalées sur 19 jours (du 07/02/2027 au 26/02/2027) : date de fin ou dates des parcours à vérifier.
@@ -74,7 +73,7 @@ Aucune.
 - **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 
-## Dates à confirmer déplacées (411)
+## Dates à confirmer déplacées (410)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -347,7 +346,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT787** La montée de la Gavaresse | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT788** Tour de Guip | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT789** A girandulata di u Gozzi | mardi 2 février 2027 | dimanche 31 janvier 2027 |
-| **EVT790** Grand Raid Kiprun 3 Vallées Moûtiers | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT791** Trail de la crête | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT792** 8 Km Pierre Petit | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT793** Trail de fontaine de Vaucluse | mardi 2 février 2027 | dimanche 31 janvier 2027 |
