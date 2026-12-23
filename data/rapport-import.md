@@ -1,6 +1,6 @@
 # Rapport d’import de la base des courses
 
-Import du 23/12/2026 18:41:47 depuis export CSV de la feuille.
+Import du 23/12/2026 18:49:16 depuis export CSV de la feuille.
 
 - 4769 lignes lues, 4588 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier ».
 - 1799 événements et 4588 parcours sur le site.
@@ -11,7 +11,7 @@ Import du 23/12/2026 18:41:47 depuis export CSV de la feuille.
 
 Aucune.
 
-## À vérifier (59)
+## À vérifier (58)
 
 - **EVT001** La Foulée des Monts d'Ain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT002** Val'Oween Trail : Photo : vignette de recherche Google, à remplacer par le lien de l’image d’origine (photo ignorée).
@@ -69,7 +69,6 @@ Aucune.
 - **EVT1343** Trail de l'Antenne de Mayet : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT1344** LB Trail Urbain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT1832** Tiger Balm Ultra 01 : Dates étalées sur 29 jours (du 11/06/2027 au 10/07/2027) : date de fin ou dates des parcours à vérifier.
-- **EVT1858** Baie du Mont-Saint-Michel by UTMB : Dates étalées sur 32 jours (du 15/09/2027 au 17/10/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 
