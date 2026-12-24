@@ -1,11 +1,11 @@
 # Rapport d’import de la base des courses
 
-Import du 24/12/2026 13:22:41 depuis export CSV de la feuille.
+Import du 24/12/2026 16:26:47 depuis export CSV de la feuille.
 
-- 4769 lignes lues, 4588 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier ».
-- 1799 événements et 4588 parcours sur le site.
+- 4766 lignes lues, 4580 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 5 « Annulée ».
+- 1798 événements et 4580 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 529 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 410 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 528 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 409 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
@@ -72,7 +72,7 @@ Aucune.
 - **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 
-## Dates à confirmer déplacées (410)
+## Dates à confirmer déplacées (409)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -204,7 +204,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT616** RURban Noz Trail de Daoulas | lundi 11 janvier 2027 | dimanche 10 janvier 2027 |
 | **EVT617** Les foulées du malbec | mardi 12 janvier 2027 | dimanche 10 janvier 2027 |
 | **EVT618** Le Trail di Sermanu | mardi 12 janvier 2027 | dimanche 10 janvier 2027 |
-| **EVT619** Trail des amoureux du Coudon | mardi 12 janvier 2027 | dimanche 10 janvier 2027 |
 | **EVT620** Boucle gardannaise | mardi 12 janvier 2027 | dimanche 10 janvier 2027 |
 | **EVT621** Course de la Duchesse | mardi 12 janvier 2027 | dimanche 10 janvier 2027 |
 | **EVT622** Trail de la galette | mardi 12 janvier 2027 | dimanche 10 janvier 2027 |
