@@ -458,7 +458,7 @@ for (let y = 2026, m = 10; `${y}-${String(m).padStart(2, '0')}` < today.slice(0,
   if (!published.has(from)) redirects.push([from, 'calendrier']);
 }
 // Fiches fusionnées : l'ancienne adresse renvoie vers la bonne.
-for (const [from, to] of [['course/evt1032-black-mountain-trail', 'course/evt1037-black-mountain-trail'], ['course/evt730-couse-nature-la-plaine-mer', 'course/evt730-course-nature-la-plaine-mer']]) {
+for (const [from, to] of [['course/evt1032-black-mountain-trail', 'course/evt1037-black-mountain-trail'], ['course/evt730-couse-nature-la-plaine-mer', 'course/evt730-course-nature-la-plaine-mer'], ['course/evt1120-trail-de-la-double-siorac-de-riberac', 'course/evt766-trail-de-la-double']]) {
   if (!published.has(from) && published.has(to)) redirects.push([from, to]);
 }
 for (const [from, to] of redirects) {
