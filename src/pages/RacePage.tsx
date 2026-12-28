@@ -68,7 +68,7 @@ function RaceDetail({ event }: { event: RaceEvent }) {
   const bodyRef = useReveal<HTMLDivElement>('.panel', [course.id, !!trackState.track]);
 
   useEffect(() => {
-    document.title = raceTitle(event.name, event.edition ?? event.dateStart.slice(0, 4), event.city);
+    document.title = raceTitle(event);
     return () => {
       document.title = 'Take Ton Trail';
     };

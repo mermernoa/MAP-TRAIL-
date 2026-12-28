@@ -11,7 +11,8 @@ import { dirname, join } from 'node:path';
 import type { RaceEvent } from '../src/data/types';
 import { collectionItems, COLLECTIONS } from '../src/lib/collections';
 import { formatRange } from '../src/lib/dates';
-import { departementOf, monthsWithRaces } from '../src/lib/departements';
+import { DEPARTEMENTS, departementOf, monthPage, monthsWithRaces, REGIONS } from '../src/lib/departements';
+import { FORMATS } from '../src/lib/formats';
 import { massifEvents, MASSIFS } from '../src/lib/massifs';
 import { courseNearbyLinks } from '../src/lib/cities';
 import { type TrailItem, trailsSite } from '../src/lib/trailPages';
@@ -386,7 +387,7 @@ for (const e of events) {
   }
   pages.push({
     path: `course/${e.id}`,
-    title: raceTitle(e.name, year, e.city),
+    title: raceTitle(e),
     description: raceDescription(e, courses, year, when, estimated),
     lastmod: e.updatedAt,
     image,
@@ -413,10 +414,15 @@ for (const [path, title, description, noindex] of STATIC) {
   pages.push({ path, title: infoTitle(title), description, body: `<h1>${esc(title)}</h1><p>${esc(description)}</p>`, noindex });
 }
 
-// Même course saisie deux fois dans la feuille (signalée dans data/rapport-import.md) : même titre.
+// Même course saisie deux fois dans la feuille (signalée dans data/rapport-import.md) : même nom, même année, même ville.
 // La fiche à date officielle (sinon la plus récente) reste la page de référence pour Google.
 const byTitle = new Map<string, Page[]>();
-for (const p of pages) if (p.path.startsWith('course/')) byTitle.set(p.title, [...(byTitle.get(p.title) ?? []), p]);
+for (const p of pages) {
+  if (!p.path.startsWith('course/')) continue;
+  const e = events.find((x) => `course/${x.id}` === p.path)!;
+  const key = `${e.name}|${e.edition ?? e.dateStart.slice(0, 4)}|${e.city}`.toLowerCase();
+  byTitle.set(key, [...(byTitle.get(key) ?? []), p]);
+}
 for (const group of byTitle.values()) {
   if (group.length < 2) continue;
   const ev = (p: Page) => events.find((e) => `course/${e.id}` === p.path)!;
@@ -430,6 +436,33 @@ for (const p of pages) {
   const file = join(DIST, !p.path ? 'index.html' : p.path.endsWith('/') ? `${p.path}index.html` : `${p.path}.html`);
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, render(p));
+}
+/**
+ * Croisements format × lieu sans page en ce moment (plus assez de courses) : l'adresse, déjà
+ * connue de Google, renvoie vers la page du lieu au lieu de répondre 404. GitHub Pages ne sait
+ * pas faire de redirection 301 : Google traite « refresh » à 0 seconde comme une redirection
+ * permanente. Même chose pour les mois passés, vers le calendrier. Hors du plan du site.
+ */
+const published = new Set(pages.map((p) => p.path));
+const redirects: [string, string][] = [];
+const places = [...REGIONS, ...DEPARTEMENTS].map((p) => p.slug);
+for (const f of FORMATS) {
+  for (const place of places) {
+    const from = `trails/${f.slug}-${place}`;
+    if (!published.has(from)) redirects.push([from, published.has(`trails/${place}`) ? `trails/${place}` : 'trails/']);
+  }
+}
+for (const place of places) if (!published.has(`trails/${place}`)) redirects.push([`trails/${place}`, 'trails/']);
+for (let y = 2026, m = 10; `${y}-${String(m).padStart(2, '0')}` < today.slice(0, 7); m === 12 ? ((y += 1), (m = 1)) : (m += 1)) {
+  const from = `trails/${monthPage(`${y}-${String(m).padStart(2, '0')}`).slug}`;
+  if (!published.has(from)) redirects.push([from, 'calendrier']);
+}
+for (const [from, to] of redirects) {
+  const url = `${SITE_URL}/${to}`;
+  writeFileSync(
+    join(DIST, `${from}.html`),
+    `<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><title>Take Ton Trail</title><link rel="canonical" href="${url}"><meta http-equiv="refresh" content="0; url=${url}"></head><body><p><a href="${url}">Voir les courses</a></p></body></html>\n`,
+  );
 }
 // Adresse inconnue (et espace admin) : GitHub Pages sert 404.html, le site s'y retrouve tout seul.
 writeFileSync(
@@ -453,4 +486,4 @@ writeFileSync(
 );
 const basePath = new URL(`${SITE_URL}/`).pathname;
 writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: ${basePath}admin\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
-console.log(`${pages.length} pages, ${indexed.length} dans le plan du site (${SITE_URL})`);
+console.log(`${redirects.length} redirections, ${pages.length} pages, ${indexed.length} dans le plan du site (${SITE_URL})`);
