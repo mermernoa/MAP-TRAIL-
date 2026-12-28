@@ -1,11 +1,11 @@
 # Rapport d’import de la base des courses
 
-Import du 28/12/2026 18:43:07 depuis export CSV de la feuille.
+Import du 28/12/2026 18:48:07 depuis export CSV de la feuille.
 
 - 4766 lignes lues, 4580 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 5 « Annulée ».
 - 1797 événements et 4580 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 470 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 358 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 467 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 356 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
@@ -72,7 +72,7 @@ Aucune.
 - **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte-Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 
-## Dates à confirmer déplacées (358)
+## Dates à confirmer déplacées (356)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -252,7 +252,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT709** Trail du Château de Pierrefonds | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT711** Trail hivernal du Levezou | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT712** Lekorneko bidaia | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
-| **EVT715** Urban trail lillebonne | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT718** La martiniquaise | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT719** Le nordic trail | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT720** Etampes trolls | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
@@ -284,7 +283,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT766** Trail de la double | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT767** Snow race de Montgenèvre | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT768** Trail de la pierre du loup | lundi 1er février 2027 | dimanche 31 janvier 2027 |
-| **EVT769** Trail du bois charmant | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT770** La Boucle des Joggeurs | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT771** Badens Trail Run | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT773** Foulées moissonnaises | lundi 1er février 2027 | dimanche 31 janvier 2027 |
