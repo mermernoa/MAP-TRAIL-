@@ -1,6 +1,6 @@
 # Rapport d’import de la base des courses
 
-Import du 28/12/2026 22:09:50 depuis export CSV de la feuille.
+Import du 28/12/2026 22:31:13 depuis export CSV de la feuille.
 
 - 4766 lignes lues, 4562 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 23 « Annulée ».
 - 1791 événements et 4562 parcours sur le site.
@@ -11,7 +11,7 @@ Import du 28/12/2026 22:09:50 depuis export CSV de la feuille.
 
 Aucune.
 
-## À vérifier (58)
+## À vérifier (57)
 
 - **EVT001** La Foulée des Monts d'Ain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT002** Val'Oween Trail : Photo : vignette de recherche Google, à remplacer par le lien de l’image d’origine (photo ignorée).
@@ -66,7 +66,6 @@ Aucune.
 - **EVT1266** La TransPyreneA - 100% Basque : Dates étalées sur 17 jours (du 01/08/2027 au 18/08/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT1343** Trail de l'Antenne de Mayet : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT1344** LB Trail Urbain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
-- **EVT1832** Tiger Balm Ultra 01 : Dates étalées sur 29 jours (du 11/06/2027 au 10/07/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte-Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 - **EVT896** Trail des Poères : Doublon probable de EVT1373 (Marcelcave, 2027-04-04 ; ici Marcelcave, 2027-04-04) : garder une seule des deux.
