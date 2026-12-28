@@ -1,11 +1,11 @@
 # Rapport d’import de la base des courses
 
-Import du 28/12/2026 16:36:02 depuis export CSV de la feuille.
+Import du 28/12/2026 18:23:07 depuis export CSV de la feuille.
 
 - 4766 lignes lues, 4580 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 5 « Annulée ».
 - 1798 événements et 4580 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 495 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 380 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 480 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 367 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
@@ -72,7 +72,7 @@ Aucune.
 - **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 
-## Dates à confirmer déplacées (380)
+## Dates à confirmer déplacées (367)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -184,7 +184,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT600** Trail urbain nocturne de la cité de l'écrit | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT601** Le 13 de blaincourt | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT603** Trail'Eurre | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
-| **EVT604** Metabief snow trail | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT605** Trail nocturne de l'Inuit | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT606** La Folle Nétéï | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT607** La mosnacoturne | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
@@ -215,7 +214,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT651** Serre chevalier snow trail | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT652** Le trail des lapins | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT653** Rimbaud city trail | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
-| **EVT654** Le trail du ciron | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT655** Lum'Yerres | lundi 18 janvier 2027 | dimanche 17 janvier 2027 |
 | **EVT656** Laissac Biathlon Trail | lundi 18 janvier 2027 | dimanche 17 janvier 2027 |
 | **EVT657** Laissac Biathlon Trail Running | lundi 18 janvier 2027 | dimanche 17 janvier 2027 |
@@ -240,8 +238,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT679** Duo des deux saint haon | mardi 19 janvier 2027 | dimanche 17 janvier 2027 |
 | **EVT685** Trail blanc de l'envolée | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT686** Trail piton de la fournaise | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
-| **EVT688** Trail de bize minervois | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
-| **EVT692** Trail Chantelle sports nature | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT693** Le dernier homme debout Morvan | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT694** Trail Tous Pour Alex | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT695** Foulée de La Cote Ouest | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
@@ -251,9 +247,7 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT699** Trail Blanc du Corbier | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT700** Trail nocturne du Taillan | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT701** Les foulées du mingot | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
-| **EVT703** Trail de Pignan | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT704** Trails chantelle sports nature | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
-| **EVT705** Trail de la galinette | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT706** Trail des coteaux du lyonnais | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT707** Trail'R Run | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT708** La foulée tricastine | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
@@ -262,7 +256,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT712** Lekorneko bidaia | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT714** Trail des pirates | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT715** Urban trail lillebonne | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
-| **EVT716** Trail des moines | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT718** La martiniquaise | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT719** Le nordic trail | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT720** Etampes trolls | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
@@ -290,7 +283,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT754** La city urban trail | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT756** Le trail fort et vert | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT757** La mythik | lundi 1er février 2027 | dimanche 31 janvier 2027 |
-| **EVT758** Trail des calanques | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT759** Trail Blanc "Dragonale Givrée" | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT760** Trail de grand Cognac | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT762** Trail du douvez guipavas | lundi 1er février 2027 | dimanche 31 janvier 2027 |
@@ -303,7 +295,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT769** Trail du bois charmant | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT770** La Boucle des Joggeurs | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT771** Badens Trail Run | lundi 1er février 2027 | dimanche 31 janvier 2027 |
-| **EVT772** L'hivernale | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT773** Foulées moissonnaises | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT774** Le free go | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT775** L'estrail'chure | lundi 1er février 2027 | dimanche 31 janvier 2027 |
@@ -312,7 +303,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT778** Course de la Chandeleur | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT779** La cestadaise | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT780** Le trailou | lundi 1er février 2027 | dimanche 31 janvier 2027 |
-| **EVT781** ClermonTrail | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT782** Hard'iden Blanc | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT783** Dark trail | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT784** Trail des loupiotes | lundi 1er février 2027 | dimanche 31 janvier 2027 |
@@ -342,7 +332,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT833** Urban trail du centenaire du 1er Rec | lundi 8 février 2027 | dimanche 7 février 2027 |
 | **EVT834** La lrun | lundi 8 février 2027 | dimanche 7 février 2027 |
 | **EVT835** Lautrec Trail Nocturne | lundi 8 février 2027 | dimanche 7 février 2027 |
-| **EVT836** Trail des ruthènes | lundi 8 février 2027 | dimanche 7 février 2027 |
 | **EVT837** Hendaia trail | lundi 8 février 2027 | dimanche 7 février 2027 |
 | **EVT839** Foulées et Trail des résistants | lundi 8 février 2027 | dimanche 7 février 2027 |
 | **EVT840** La mazerollaise | lundi 8 février 2027 | dimanche 7 février 2027 |
@@ -359,12 +348,10 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT853** Trail d'Èze | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT854** Trail Caluire Rhône Saône | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT855** Rochebaron trail | mardi 9 février 2027 | dimanche 7 février 2027 |
-| **EVT856** La galopade des amoureux | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT857** Trail des valentins | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT858** La gassinoise | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT859** Trail du ruisseau | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT860** Trail du boeuf | mardi 9 février 2027 | dimanche 7 février 2027 |
-| **EVT861** Le snow trail du queyras | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT883** Trail le Hibou | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT886** Trail de Saint-Fuscien (AMP) | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT887** Cottenchy Trail Aventure | dimanche 7 mars 2027 | samedi 6 mars 2027 |
