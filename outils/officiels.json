@@ -1,0 +1,6392 @@
+[
+ {
+  "id": "evt124-urban-trail-d-amplepuis",
+  "nom": "Urban Trail d'Amplepuis",
+  "ville": "Amplepuis",
+  "date": "2026-10-31",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/urban-trail-damplepuis-15408",
+  "devine": [],
+  "lien": "429"
+ },
+ {
+  "id": "evt992-course-de-l-epiphanie",
+  "nom": "Course de l'épiphanie",
+  "ville": "Fouras",
+  "date": "2027-01-02",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/course-de-lepiphanie",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/course-de-lepiphanie_E64EN",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.larochelle.fr/",
+    "La Rochelle"
+   ],
+   [
+    "https://www.iledere.com/decouvrir/les-incontournables/les-marais-salants/",
+    "marais salants de l’île de Ré"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt572-la-moursoise",
+  "nom": "La Moursoise",
+  "ville": "Mours-Saint-Eusèbe",
+  "date": "2027-01-02",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-moursoise-5966",
+  "devine": [],
+  "lien": "429"
+ },
+ {
+  "id": "evt571-randon-nuit",
+  "nom": "Randon nuit",
+  "ville": "Monts-de-Randon",
+  "date": "2027-01-02",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/randon-nuit-7845",
+  "devine": [],
+  "lien": "429"
+ },
+ {
+  "id": "evt613-beille-trail",
+  "nom": "Beille Trail",
+  "ville": "Les Cabannes",
+  "date": "2027-01-03",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/beille-trail-12825",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt568-course-du-debut-de-l-an",
+  "nom": "Course du début de l'an",
+  "ville": "L'Arbresle",
+  "date": "2027-01-03",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/course-du-debut-de-lan-12736",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt575-cross-des-loups",
+  "nom": "Cross des loups",
+  "ville": "Bruyères-et-Montbérault",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/cross-des-loups-8377",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt581-la-detox-du-causse",
+  "nom": "La détox du causse",
+  "ville": "Sébazac-Concourès",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-detox-du-causse-6825",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt994-la-fuvelaine",
+  "nom": "La Fuvelaine",
+  "ville": "Fuveau",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/la-fuvelaine",
+  "devine": [],
+  "lien": [
+   [
+    "https://stock.adobe.com/fr/contributor/201004704/jacky-jeannet?load_type=author&prev_url=detail",
+    "Jacky Jeannet"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/la-fuvelaine_hYnuq",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.museegranet-aixenprovence.fr/accueil",
+    "Musée Granet"
+   ],
+   [
+    "https://www.la-provence-verte.net/decouvrir/top10-sainte-victoire.php",
+    "Le massif de la Sainte-Victoire"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt574-la-galoupadenn-des-timouns",
+  "nom": "La galoupadenn des timouns",
+  "ville": "Guingamp",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-galoupadenn-des-timouns-4285",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt583-trail-de-la-montagne-ardechoise",
+  "nom": "Trail de la montagne ardéchoise",
+  "ville": "Usclades-et-Rieutord",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-montagne-ardechoise-5489",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt576-corrida-de-maillezais",
+  "nom": "Corrida de maillezais",
+  "ville": "Maillezais",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/corrida-de-maillezais-12743",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt584-devol-ice-trail",
+  "nom": "Dévol'ice trail",
+  "ville": "Le Dévoluy",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/devolice-trail-5962",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt579-doggy-trail",
+  "nom": "Doggy trail",
+  "ville": "Trois-Rivières",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/doggy-trail-10425",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt993-l-hivernale-des-lacs",
+  "nom": "L'Hivernale des Lacs",
+  "ville": "Orthez",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/lhivernale-des-lacs",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/lhivernale-des-lacs_tDQ9p",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt586-otantik-trail",
+  "nom": "Otantik trail",
+  "ville": "Gros-Morne",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/otantik-trail-9076",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt585-souvenir-jean-claude-moutet-urban-trail",
+  "nom": "Souvenir jean-claude moutet - urban trail",
+  "ville": "Toulouges",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/souvenir-jean-claude-moutet-urban-trail-9973",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt995-trail-de-l-agenais",
+  "nom": "Trail de l'Agenais",
+  "ville": "Bajamont",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-de-l-agenais",
+  "devine": [],
+  "lien": [
+   [
+    "https://stock.adobe.com/fr/contributor/210252575/riin-inspiration?load_type=author&prev_url=detail",
+    "Riin'Inspiration"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/trail-de-l-agenais_AwC88",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt577-trail-de-los-astiaus",
+  "nom": "Trail de los astiaus",
+  "ville": "Meilhan",
+  "date": "2027-01-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-los-astiaus-6808",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt588-trail-blanc-vauban-by-night",
+  "nom": "Trail blanc vauban by night",
+  "ville": "Briançon",
+  "date": "2027-01-06",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/-trail-blanc-vauban-by-night-8772",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt589-trail-blanc-de-la-pesse",
+  "nom": "Trail blanc de la Pesse",
+  "ville": "La Pesse",
+  "date": "2027-01-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-de-la-pesse-6585",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt590-trail-blanc-du-val-d-allos",
+  "nom": "Trail blanc du Val d'Allos",
+  "ville": "Allos",
+  "date": "2027-01-08",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-du-val-dallos-6870",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt591-cross-de-l-epiphanie",
+  "nom": "Cross de l'épiphanie",
+  "ville": "Colembert",
+  "date": "2027-01-08",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/cross-de-lepiphanie-7746",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt996-la-traque-au-darou",
+  "nom": "La Traque au Darou",
+  "ville": "Saint-Dié-des-Vosges",
+  "date": "2027-01-09",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/la-traque-au-darou",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/la-traque-au-darou_3Nrpp",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt997-red-night",
+  "nom": "Red Night",
+  "ville": "Panzoult",
+  "date": "2027-01-09",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/red-night",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/red-night_wUNBY",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.ville-chinon.com/",
+    "Chinon"
+   ],
+   [
+    "https://www.fontevraud.fr/",
+    "l'abbaye de Fontevraud"
+   ],
+   [
+    "https://www.parc-loire-anjou-touraine.fr/",
+    "parc naturel régional Loire-Anjou-Touraine"
+   ],
+   [
+    "https://www.tours.fr/",
+    "Tours"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1000-trail-nocturne-la-frontale",
+  "nom": "Trail Nocturne la Frontale",
+  "ville": "Saint-Jean-les-Deux-Jumeaux",
+  "date": "2027-01-09",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-nocturne-la-frontale",
+  "devine": [],
+  "lien": 404
+ },
+ {
+  "id": "evt999-l-ayguadoise",
+  "nom": "L'Ayguadoise",
+  "ville": "Hyères",
+  "date": "2027-01-09",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/l-ayguadoise",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/l-ayguadoise_EC4gm",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://villanoailles.com/",
+    "Villa de Noailles"
+   ],
+   [
+    "https://www.sunportcros.com/plongee",
+    "Centre de Plongée Port Cros"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt606-la-folle-netei",
+  "nom": "La Folle Nétéï",
+  "ville": "Hillion",
+  "date": "2027-01-09",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-folle-netei-833",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt601-le-13-de-blaincourt",
+  "nom": "Le 13 de blaincourt",
+  "ville": "Blaincourt-lès-Précy",
+  "date": "2027-01-09",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/le-13-de-blaincourt-10434",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt604-metabief-snow-trail",
+  "nom": "Metabief snow trail",
+  "ville": "Métabief",
+  "date": "2027-01-09",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/metabief-snow-trail-6465",
+  "devine": [
+   {
+    "url": "https://metabief-snow-trail.fr/",
+    "titre": "Métabief Snow Trail – Trail blanc de Métabief",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "nscris 7 edition  samedi 16 janvier 2027 le t",
+     "ligne de depart ? samedi 16 janvier 2027  dep"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt883-trail-le-hibou",
+  "nom": "Trail le Hibou",
+  "ville": "Fismes",
+  "date": "2027-01-09",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/fr/course/le-hibou",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/le-hibou_2Qd9T",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt594-urban-trail-de-montpellier",
+  "nom": "Urban trail de Montpellier",
+  "ville": "Montpellier",
+  "date": "2027-01-09",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/urban-trail-de-montpellier-4292",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt998-urban-trail-la-rochelle",
+  "nom": "Urban Trail la Rochelle",
+  "ville": "La Rochelle",
+  "date": "2027-01-09",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/urban-trail-la-rochelle",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/urban-trail-la-rochelle_8c9fP",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.reserve-baie-aiguillon.fr",
+    "réserve naturelle de la baie de l'Aiguillon"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt621-course-de-la-duchesse",
+  "nom": "Course de la Duchesse",
+  "ville": "Moncel-lès-Lunéville",
+  "date": "2027-01-10",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/course-de-la-duchesse-7630",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt611-la-caropolitaine",
+  "nom": "La caropolitaine",
+  "ville": "Villiers-Charlemagne",
+  "date": "2027-01-10",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-caropolitaine-10436",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt618-le-trail-di-sermanu",
+  "nom": "Le Trail di Sermanu",
+  "ville": "Sermano",
+  "date": "2027-01-10",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/le-trail-di-sermanu-12894",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt580-trail-de-lamontjoie",
+  "nom": "Trail de Lamontjoie",
+  "ville": "Lamontjoie",
+  "date": "2027-01-10",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-lamontjoie-7399",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt597-x-trail-run-beaumont",
+  "nom": "X Trail Run Beaumont",
+  "ville": "Beaumont-sur-Oise",
+  "date": "2027-01-10",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/x-trail-run-beaumont-10090",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt623-el-volo-sprint-chocolat",
+  "nom": "El volo sprint & chocolat",
+  "ville": "Céret",
+  "date": "2027-01-10",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/el-volo-sprint-and-chocolat-9928",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt616-rurban-noz-trail-de-daoulas",
+  "nom": "RURban Noz Trail de Daoulas",
+  "ville": "Daoulas",
+  "date": "2027-01-10",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/rurban-noz-trail-de-daoulas-12867",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt622-trail-de-la-galette",
+  "nom": "Trail de la galette",
+  "ville": "Chaumont",
+  "date": "2027-01-10",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-galette-8813",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt614-trail-des-vikings",
+  "nom": "Trail des Vikings",
+  "ville": "Brehal",
+  "date": "2027-01-10",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-vikings-15906",
+  "devine": [
+   {
+    "url": "https://www.trail-des-vikings.fr/",
+    "titre": "Accueil",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "alerie trail des vikings 11 janvier 2026 a st"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt612-trail-du-calvaire-aramon",
+  "nom": "Trail du calvaire Aramon",
+  "ville": "Aramon",
+  "date": "2027-01-10",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-du-calvaire-aramon-7692",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt625-trail-et-marche-des-rois-de-pouance",
+  "nom": "Trail et marche des rois de Pouancé",
+  "ville": "Ombrée d'Anjou",
+  "date": "2027-01-13",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-et-marche-des-rois-de-pouance-7755",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt624-trail-nocturne-pornichet",
+  "nom": "Trail nocturne Pornichet",
+  "ville": "Pornichet",
+  "date": "2027-01-13",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-nocturne-pornichet-7795",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1001-le-trail-des-monts-et-merveilles",
+  "nom": "Le trail des Monts et Merveilles",
+  "ville": "Compreignac",
+  "date": "2027-01-14",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/le-trail-des-monts-et-merveilles",
+  "devine": [],
+  "lien": [
+   [
+    "https://stock.adobe.com/fr/contributor/208906136/benjamin?load_type=author&prev_url=detail",
+    "Benjamin"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/le-trail-des-monts-et-merveilles_z3hTQ",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "http://www.tourisme-montsdulimousin.fr",
+    "monts limousins"
+   ],
+   [
+    "http://www.lacsaintpardoux.fr",
+    "lac de Saint-Pardoux"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt626-trail-de-la-presqu-ile",
+  "nom": "Trail de la presqu'île",
+  "ville": "Pleubian",
+  "date": "2027-01-14",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-presquile-10694",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt627-val-tho-trail",
+  "nom": "Val Tho Trail",
+  "ville": "Les Belleville",
+  "date": "2027-01-14",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/val-tho-trail-7749",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt648-la-romeufontaine",
+  "nom": "La romeufontaine",
+  "ville": "Font-Romeu-Odeillo-Via",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-romeufontaine-8736",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt652-le-trail-des-lapins",
+  "nom": "Le trail des lapins",
+  "ville": "Labeuvrière",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/le-trail-des-lapins-15140",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt654-le-trail-du-ciron",
+  "nom": "Le trail du ciron",
+  "ville": "Bernos-Beaulac",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/le-trail-du-ciron-7782",
+  "devine": [
+   {
+    "url": "https://trailduciron.com/",
+    "titre": "Trail du Ciron",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " sur le chemin en foret. 17 decembre 2026 9 mi"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt628-les-lumieres-de-la-muzelle",
+  "nom": "Les lumières de la muzelle",
+  "ville": "Les Deux Alpes",
+  "date": "2027-01-16",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/les-lumieres-de-la-muzelle-10896",
+  "devine": [
+   {
+    "url": "https://www.leslumieresdelamuzelle.com/",
+    "titre": "Trail | Lumières de la Muzelle | Les Deux Alpes",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " through the menu items. 16 janvier 2027 insc",
+     " defi de la muzelle 16 - 20 aout 2027 le t",
+     " vallees de l'oisans 4 - 10 juillet 2027 le g",
+     "cours de la muzelle 25 - 30 juillet 2027 un c"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt645-o-xyrace-trail-blanc-jurassien",
+  "nom": "O'xyrace trail blanc jurassien",
+  "ville": "Les Rousses",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/o-xyrace-trail-blanc-jurassien-5960",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt629-snow-trail-by-utma",
+  "nom": "Snow Trail by UTMA",
+  "ville": "Commana",
+  "date": "2027-01-16",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/snow-trail-by-utma-15410",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt643-trail-de-la-glissoire",
+  "nom": "Trail de la Glissoire",
+  "ville": "Avion",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-glissoire-10286",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt633-trail-des-gets",
+  "nom": "Trail des Gets",
+  "ville": "Les Gets",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-gets-6693",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt647-trail-des-lions-nocturne",
+  "nom": "Trail des lions nocturne",
+  "ville": "Plauzat",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-lions-nocturne-8725",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1002-foulees-du-chateau-de-caveirac",
+  "nom": "Foulées du Château de Caveirac",
+  "ville": "Caveirac",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/foulees-du-chateau-de-caveirac",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/foulees-du-chateau-de-caveirac_zU3q7",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.arenes-nimes.com/",
+    "Arenes de Nîmes"
+   ],
+   [
+    "https://www.remparts-carcassonne.fr/",
+    "Cité de Carcassonne"
+   ],
+   [
+    "https://pontdugard.fr/fr",
+    "Pont du Gard"
+   ],
+   [
+    "https://www.cevennes-tourisme.fr/",
+    "Cévennes"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1003-itx-in-trail-xperience",
+  "nom": "ITX - In'Trail Xperience",
+  "ville": "Quimper",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt649-la-pote-trail",
+  "nom": "La pote trail",
+  "ville": "Lamballe-Armor",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-pote-trail-553",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt640-le-dernier-homme-debout-vendee",
+  "nom": "Le dernier homme debout Vendée",
+  "ville": "Saint-Laurent-sur-Sèvre",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/le-dernier-homme-debout-vendee-7537",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt653-rimbaud-city-trail",
+  "nom": "Rimbaud city trail",
+  "ville": "Charleville-Mézières",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/rimbaud-city-trail-5795",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1005-ronde-de-la-tam",
+  "nom": "Ronde de la tam",
+  "ville": "Montady",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/ronde-de-la-tam-2",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.marathons.com/fr/events/ronde-de-la-tam_BTBvM",
+    "Voir sur Marathons.com"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/ronde-de-la-tam_BTBvM",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.tourisme-carcassonne.fr/",
+    "Carcassonne"
+   ],
+   [
+    "https://pontdugard.fr/fr",
+    "pont du Gard"
+   ],
+   [
+    "https://www.sete.fr/",
+    "Sète"
+   ],
+   [
+    "https://www.reserveafricainesigean.fr/",
+    "Réserve Africaine de Sigean"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt637-trail-de-la-bixintxo",
+  "nom": "Trail de la bixintxo",
+  "ville": "Ciboure",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-bixintxo-8904",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt630-trail-nocturne-des-rois",
+  "nom": "Trail nocturne des rois",
+  "ville": "Villemur-sur-Tarn",
+  "date": "2027-01-16",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-nocturne-des-rois-5329",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1004-trail-saint-roch-de-caveirac",
+  "nom": "Trail Saint Roch de Caveirac",
+  "ville": "Caveirac",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-saint-roch-de-caveirac",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-saint-roch-de-caveirac_U63r8",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt646-trail-ethon-des-enclaves",
+  "nom": "Trail'ethon des enclaves",
+  "ville": "Gardères",
+  "date": "2027-01-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/-trailethon-des-enclaves-8784",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt661-l-escapade",
+  "nom": "L'escapade",
+  "ville": "Escalquens",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/lescapade-9212",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt664-bac-trail",
+  "nom": "Bac trail",
+  "ville": "Saint-Ciers-sur-Gironde",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/bac-trail-12908",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt675-bol-d-air",
+  "nom": "Bol d'air",
+  "ville": "Saint-Avertin",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/bol-d-air-5957",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt672-course-nocturne-de-montsales",
+  "nom": "Course nocturne de Montsalès",
+  "ville": "Montsalès",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/course-nocturne-de-montsales-4289",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt663-eco-trail-de-la-vingeanne",
+  "nom": "Éco trail de la Vingeanne",
+  "ville": "Aprey",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/eco-trail-de-la-vingeanne-4278",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt673-foulees-de-la-cote-d-ouest",
+  "nom": "Foulées de la Côte d'Ouest",
+  "ville": "Saint-Paul",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/foulees-de-la-cote-douest-7672",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt658-hivernaigoual-trail",
+  "nom": "Hivernaigoual Trail",
+  "ville": "L'esperou",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/hivernaigoual-trail-15608",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt655-lum-yerres",
+  "nom": "Lum'Yerres",
+  "ville": "Yerres",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/lumyerres-7698",
+  "devine": [
+   {
+    "url": "https://www.lumyerrestrail.com/",
+    "titre": "Lum'Yerres Trail",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": true,
+    "dates": []
+   },
+   {
+    "url": "https://www.lumyerrestrail.com/",
+    "titre": "Lum'Yerres Trail",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": true,
+    "dates": []
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt678-sur-les-traces-du-gr9",
+  "nom": "Sur les traces du GR9",
+  "ville": "Nyons",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/sur-les-traces-du-gr9-8873",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt669-trail-de-la-galette",
+  "nom": "Trail de la galette",
+  "ville": "Labastide-de-Virac",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-galette-6643",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt660-trail-de-la-pierre-fendue",
+  "nom": "Trail de la pierre fendue",
+  "ville": "Le Sourn",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-pierre-fendue-4282",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt668-trail-des-potiers",
+  "nom": "Trail des potiers",
+  "ville": "La Chapelle-des-Pots",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-potiers-832",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt665-trail-insolite-de-liguge",
+  "nom": "Trail Insolite de Ligugé",
+  "ville": "Ligugé",
+  "date": "2027-01-17",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-insolite-de-liguge-13000",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt677-trail-sur-neige-romeufontaine",
+  "nom": "Trail sur neige Romeufontaine",
+  "ville": "Font-Romeu-Odeillo-Via",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-sur-neige-romeufontaine-4275",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt679-duo-des-deux-saint-haon",
+  "nom": "Duo des deux saint haon",
+  "ville": "Saint-Haon-le-Châtel",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/duo-des-deux-saint-haon-10437",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt639-foulees-de-la-baie-de-guisseny",
+  "nom": "Foulées de la baie de Guissény",
+  "ville": "Guissény",
+  "date": "2027-01-17",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/foulees-de-la-baie-de-guisseny-5967",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt656-laissac-biathlon-trail",
+  "nom": "Laissac Biathlon Trail",
+  "ville": "Laissac",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/laissac-biathlon-trail-15606",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt657-laissac-biathlon-trail-running",
+  "nom": "Laissac Biathlon Trail Running",
+  "ville": "Laissac",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/laissac-biathlon-trail-running-15607",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt635-tour-des-etangs",
+  "nom": "Tour des etangs",
+  "ville": "Cergy",
+  "date": "2027-01-17",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/tour-des-etangs-12916",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt634-trail-de-trilport",
+  "nom": "Trail de Trilport",
+  "ville": "Trilport",
+  "date": "2027-01-17",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-trilport-2719",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt676-trail-des-etangs",
+  "nom": "Trail des étangs",
+  "ville": "Cergy",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-etangs-812",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt671-trail-hivernal-du-vercors",
+  "nom": "Trail hivernal du vercors",
+  "ville": "Villard-de-Lans",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-hivernal-du-vercors-12981",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt674-trail-nocturne-de-gelos",
+  "nom": "Trail Nocturne de Gelos",
+  "ville": "Gelos",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-nocturne-de-gelos-12828",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt670-virada-de-falicoun",
+  "nom": "Virada de falicoun",
+  "ville": "Falicon",
+  "date": "2027-01-17",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/virada-de-falicoun-5289",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1006-trail-du-chateau-de-beaumesnil",
+  "nom": "Trail du Château de Beaumesnil",
+  "ville": "Beaumesnil",
+  "date": "2027-01-20",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-du-chateau-de-beaumesnil",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-du-chateau-de-beaumesnil_zpwrf",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.chateaubeaumesnil.com/fr",
+    "Château de Beaumesnil"
+   ],
+   [
+    "https://www.les-plus-beaux-villages-de-france.org/fr/nos-villages/le-bec-hellouin/",
+    "Le Bec-Hellouin"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt680-caval-cade",
+  "nom": "Caval'cade",
+  "ville": "Jaunay-Marigny",
+  "date": "2027-01-22",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/cavalcade-5959",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt682-championnat-trail-trans-volcano",
+  "nom": "Championnat Trail Trans Volcano",
+  "ville": "La Plaine Des Cafres",
+  "date": "2027-01-23",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/championnat-trail-trans-volcano-17862",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt681-championnat-trail-trans-volcano-67-km",
+  "nom": "Championnat Trail Trans Volcano 67 Km",
+  "ville": "La Plaine Des Cafres",
+  "date": "2027-01-23",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/championnat-trail-trans-volcano-67-km-17665",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt695-foulee-de-la-cote-ouest",
+  "nom": "Foulée de La Cote Ouest",
+  "ville": "La Saline",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/foulee-de-la-cote-ouest-15614",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt698-l-hivernale-de-la-grande-champagne",
+  "nom": "L'hivernale de la grande champagne",
+  "ville": "Bouteville",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/lhivernale-de-la-grande-champagne-6816",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1117-layrac-trail",
+  "nom": "Layrac trail",
+  "ville": "Layrac",
+  "date": "2027-01-23",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt686-trail-piton-de-la-fournaise",
+  "nom": "Trail piton de la fournaise",
+  "ville": "Le Tampon",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-piton-de-la-fournaise-10443",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt684-trail-trans-volcano-67-km",
+  "nom": "Trail Trans Volcano 67 Km",
+  "ville": "La Plaine Des Cafres",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-trans-volcano-67-km-15609",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt721-urban-trail-de-villeneuve-lez-avignon",
+  "nom": "Urban trail de Villeneuve lez Avignon",
+  "ville": "Villeneuve-lès-Avignon",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/urban-trail-de-villeneuve-lez-avignon-8678",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1118-urban-trail-houdan",
+  "nom": "Urban Trail Houdan",
+  "ville": "Houdan",
+  "date": "2027-01-23",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1007-course-nature-des-vignobles-du-cap",
+  "nom": "Course Nature des Vignobles du Cap",
+  "ville": "Leucate",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/course-nature-des-vignobles-du-cap",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/course-nature-des-vignobles-du-cap_pzqC9",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.remparts-carcassonne.fr/",
+    "Cité de Carcassonne"
+   ],
+   [
+    "https://www.reserveafricainesigean.fr/",
+    "réserve africaine de Sigean"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt696-tbz-trail-de-baziege-survivor",
+  "nom": "Tbz trail de baziege survivor",
+  "ville": "Baziège",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/tbz-trail-de-baziege-survivor-9936",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt685-trail-blanc-de-l-envolee",
+  "nom": "Trail blanc de l'envolée",
+  "ville": "Chapelle-des-Bois",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-de-l-envolee-12921",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt699-trail-blanc-du-corbier",
+  "nom": "Trail Blanc du Corbier",
+  "ville": "Villarembert",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-du-corbier-15388",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt688-trail-de-bize-minervois",
+  "nom": "Trail de bize minervois",
+  "ville": "Bize-Minervois",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-bize-minervois-12923",
+  "devine": [
+   {
+    "url": "https://www.traildebizeminervois.fr/",
+    "titre": "Samedi 23 janvier 2027 - 14h30",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " samedi 23 janvier 2027 - 14",
+     "vier 2027 - 14h30 samedi 23 janvier 2027 - 14",
+     "ervois 2027 aura lieu le 23 janvier 2027. not"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt697-trail-solidaire-urbain-des-manuscrits",
+  "nom": "Trail solidaire urbain des manuscrits",
+  "ville": "Saint-Senier-sous-Avranches",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-solidaire-urbain-des-manuscrits-8863",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt694-trail-tous-pour-alex",
+  "nom": "Trail Tous Pour Alex",
+  "ville": "Le Pouliguen",
+  "date": "2027-01-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-tous-pour-alex-15612",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt725-course-du-pays-d-apt",
+  "nom": "Course du pays d'apt",
+  "ville": "Villars",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/course-du-pays-d-apt-12930",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt730-couse-nature-la-plaine-mer",
+  "nom": "Couse Nature La Plaine Mer",
+  "ville": "La Plaine-sur-Mer",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/couse-nature-la-plaine-mer-12935",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt733-ekotrail-des-green",
+  "nom": "Ekotrail des green",
+  "ville": "Sainte-Rose",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/ekotrail-des-green-9100",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt722-l-hivernal-de-la-grande-champagne",
+  "nom": "L'hivernal de la grande champagne",
+  "ville": "Bouteville",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/l-hivernal-de-la-grande-champagne-12920",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt689-la-marnaysienne",
+  "nom": "La Marnaysienne",
+  "ville": "Marnay",
+  "date": "2027-01-24",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-marnaysienne-12968",
+  "devine": [
+   {
+    "url": "https://lamarnaysienne.fr/",
+    "titre": "La marnaysienne",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": []
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt718-la-martiniquaise",
+  "nom": "La martiniquaise",
+  "ville": "Les Anses-d'Arlet",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-martiniquaise-4270",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt724-la-sapurienne",
+  "nom": "La sapurienne",
+  "ville": "Saivres",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-sapurienne-1537",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt728-le-birounadi-des-roumilles",
+  "nom": "Le birounadi des roumilles",
+  "ville": "Darnets",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/le-birounadi-des-roumilles-822",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt719-le-nordic-trail",
+  "nom": "Le nordic trail",
+  "ville": "Chapelle-des-Bois",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/le-nordic-trail-7687",
+  "devine": [
+   {
+    "url": "https://nordic-trail.com/",
+    "titre": "Nordic Trail – a part of Reiseteam",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": []
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt703-trail-de-pignan",
+  "nom": "Trail de Pignan",
+  "ville": "Pignan",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-pignan-4332",
+  "devine": [
+   {
+    "url": "https://traildepignan.fr/",
+    "titre": "Trail de pignan - Le blog dédié au trail et à la course en pleine nature",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": []
+   },
+   {
+    "url": "https://www.traildepignan.com/",
+    "titre": "Trail de Pignan 2027 · Trail et course nature dans l’Hérault",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": true,
+    "dates": [
+     " onglet) menu 23 janvier 24 janvier 2027 parc",
+     "ne sur ats-sport jusquau 22 janvier 2027 a 18",
+     "e chaque course, jusquau 30 novembre 2026. sin"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt706-trail-des-coteaux-du-lyonnais",
+  "nom": "Trail des coteaux du lyonnais",
+  "ville": "Taluyers",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-coteaux-du-lyonnais-7516",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1009-trail-des-zebres",
+  "nom": "Trail des Zèbres",
+  "ville": "Fouquières-lès-Lens",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-des-zebres",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-des-zebres_gen4m",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.insee.fr/en/accueil",
+    "INSEE"
+   ],
+   [
+    "https://tourisme-lenslievin.fr/explorer/se-detendre/larena-terril-trail/",
+    "Arena Terril Trail"
+   ],
+   [
+    "https://www.ville-harnes.fr/site/bois-de-florimond/",
+    "bois de Florimond"
+   ],
+   [
+    "https://eden62.fr/espaces-naturels-a-decouvrir/les-espaces-naturels-sensibles-2/terril-du-marais-de-fouqieres/",
+    "Terril du marais de Fouquières"
+   ],
+   [
+    "https://www.louvrelens.fr/",
+    "Louvre-Lens"
+   ],
+   [
+    "https://www.louvrelens.fr/",
+    "“le Racing” (Club de Lens)"
+   ],
+   [
+    "http://asport-timing.com/trail-des-zebres/contact@asport-timing.com",
+    "contact@asport-timing.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt734-trail-transvolcano-et-trail-du-tangue",
+  "nom": "Trail transvolcano et trail du tangue",
+  "ville": "Le Tampon 97430",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-transvolcano-et-trail-du-tangue-4280",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt707-trail-r-run",
+  "nom": "Trail'R Run",
+  "ville": "Treillières",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trailr-run-9120",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt704-trails-chantelle-sports-nature",
+  "nom": "Trails chantelle sports nature",
+  "ville": "Chantelle",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trails-chantelle-sports-nature-12924",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1008-la-foulee-montilienne",
+  "nom": "La Foulée Montilienne",
+  "ville": "Monteux",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/la-foulee-montilienne",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/la-foulee-montilienne_HEyN3",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt712-lekorneko-bidaia",
+  "nom": "Lekorneko bidaia",
+  "ville": "Mendionde",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/lekorneko-bidaia-12928",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt723-trail-blanc-des-14-chapeaux",
+  "nom": "Trail blanc des 14 chapeaux",
+  "ville": "France",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-des-14-chapeaux-8934",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt729-trail-blanc-givre",
+  "nom": "Trail blanc givre",
+  "ville": "Praz-sur-Arly",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-givre-10438",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt731-trail-de-l-ankou",
+  "nom": "Trail de l'ankou",
+  "ville": "Ploumilliau",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-lankou-708",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt691-trail-des-castors",
+  "nom": "Trail des castors",
+  "ville": "Florange",
+  "date": "2027-01-24",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-castors-9502",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt716-trail-des-moines",
+  "nom": "Trail des moines",
+  "ville": "Fourmies",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-moines-15307",
+  "devine": [
+   {
+    "url": "https://traildesmoines.fr/",
+    "titre": "Trail des Moines",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": []
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt717-trail-des-neiges",
+  "nom": "Trail des Neiges",
+  "ville": "Saint Regis Du Coin",
+  "date": "2027-01-24",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-neiges-15422",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt714-trail-des-pirates",
+  "nom": "Trail des pirates",
+  "ville": "Lanester",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-pirates-7447",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt732-traversee-des-pignes",
+  "nom": "Traversée des pignes",
+  "ville": "Pignans",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/traversee-des-pignes-7613",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt715-urban-trail-lillebonne",
+  "nom": "Urban trail lillebonne",
+  "ville": "Lillebonne",
+  "date": "2027-01-24",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/urban-trail-lillebonne-8763",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt735-trail-des-neiges",
+  "nom": "Trail des neiges",
+  "ville": "Beaucens",
+  "date": "2027-01-27",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-neiges-8894",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt736-thoiry-night-race",
+  "nom": "Thoiry night race",
+  "ville": "Thoiry",
+  "date": "2027-01-28",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/thoiry-night-race-8881",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1012-forest-trail-31",
+  "nom": "Forest Trail 31",
+  "ville": "Lévignac",
+  "date": "2027-01-30",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/forest-trail-31",
+  "devine": [],
+  "lien": [
+   [
+    "https://stock.adobe.com/fr/contributor/207314888/ivan-yohan?load_type=author&prev_url=detail",
+    "Ivan Yohan"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/forest-trail-31_R2fW9",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1119-roc-trail",
+  "nom": "Roc'trail",
+  "ville": "Paussac-et-Saint-Vivien",
+  "date": "2027-01-30",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt705-trail-de-la-galinette",
+  "nom": "Trail de la galinette",
+  "ville": "Cadolive",
+  "date": "2027-01-30",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-galinette-4277",
+  "devine": [
+   {
+    "url": "https://traildelagalinette.com/",
+    "titre": "Accueil",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " du stade 13950 cadolive 31 janvier 2027 accu"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt740-trail-des-carriers",
+  "nom": "Trail des carriers",
+  "ville": "Fontainebleau",
+  "date": "2027-01-30",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-carriers-12926",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1013-trail-des-meuniers",
+  "nom": "Trail des meuniers",
+  "ville": "Sonnac",
+  "date": "2027-01-30",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-des-meuniers",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-des-meuniers_MGnfD",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.leviaducdemillau.com/accueil-viaduc-de-millau.html",
+    "Viaduc de Millau"
+   ],
+   [
+    "https://www.tourisme-aveyron.com/fr/voir-faire/decouvrir-aveyron/villes-et-villages/sainte-eulalie-cernon/decouvrir-sainte-eulalie",
+    "Sainte-Eulalie-de-Cernon"
+   ],
+   [
+    "https://www.tourisme-conques.fr/fr/",
+    "Conques"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt748-trail-blanc-du-grandvaux",
+  "nom": "Trail Blanc du Grandvaux",
+  "ville": "Saint-Pierre",
+  "date": "2027-01-30",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-du-grandvaux-15424",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt744-trail-blanc-joux-plane",
+  "nom": "Trail Blanc Joux-Plane",
+  "ville": "Samoens",
+  "date": "2027-01-30",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-joux-plane-15423",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt752-trail-du-boivre-entre-terre-et-mer",
+  "nom": "Trail du boivre entre terre et mer",
+  "ville": "Saint-Brevin-les-Pins",
+  "date": "2027-01-30",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-du-boivre-entre-terre-et-mer-7625",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt743-virees-du-golf",
+  "nom": "Virées du golf",
+  "ville": "Bourges",
+  "date": "2027-01-30",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/virees-du-golf-6453",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt756-le-trail-fort-et-vert",
+  "nom": "Le trail fort et vert",
+  "ville": "Mesnières-en-Bray",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/le-trail-fort-et-vert-4302",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt762-trail-du-douvez-guipavas",
+  "nom": "Trail du douvez guipavas",
+  "ville": "Guipavas",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-du-douvez-guipavas-8746",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt771-badens-trail-run",
+  "nom": "Badens Trail Run",
+  "ville": "Badens",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/badens-trail-run-15527",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt753-challenge-jean-roure",
+  "nom": "Challenge Jean Roure",
+  "ville": "Les Pennes-Mirabeau",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/challenge-jean-roure-6905",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1011-diodurun",
+  "nom": "Diodurun",
+  "ville": "Saint-Rémy-l'Honoré",
+  "date": "2027-01-31",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/diodurun",
+  "devine": [
+   {
+    "url": "https://www.diodurun.fr/",
+    "titre": "Accueil - Diodurun",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "llage des dieux diodurun 31 janvier 2027 10 b",
+     "ps. mon dossier dimanche 31 janvier 2027  sai",
+     "icheront ici a partir du 16 janvier 2027. pou",
+     "lites  a la une 7 photos 9 novembre 2026  ajo"
+    ]
+   }
+  ],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/diodurun_dLj2b",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.chateauversailles.fr/",
+    "Château de Versailles"
+   ],
+   [
+    "https://www.chateau-rambouillet.fr/",
+    "Rambouillet"
+   ],
+   [
+    "https://www.arboretumdeversailleschevreloup.fr/fr",
+    "Chèvreloup"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt786-hivernal-caminottrail",
+  "nom": "Hivernal caminottrail",
+  "ville": "Lerm-et-Musset",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/hivernal-caminottrail-8828",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt775-l-estrail-chure",
+  "nom": "L'estrail'chure",
+  "ville": "Saumane",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/l-estrail-chure-12982",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt796-l-hivernal-trail-du-crozet",
+  "nom": "L'hivernal trail du crozet",
+  "ville": "Le Crozet",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/l-hivernal-trail-du-crozet-13010",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt770-la-boucle-des-joggeurs",
+  "nom": "La Boucle des Joggeurs",
+  "ville": "Fougerolles-Saint-Valbert",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-les-joggeurs-du-coeur-15337",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt754-la-city-urban-trail",
+  "nom": "La city urban trail",
+  "ville": "Basse-Terre",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-city-urban-trail-9244",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt774-le-free-go",
+  "nom": "Le free go",
+  "ville": "Sèvremoine",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/le-free-go-8831",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt788-tour-de-guip",
+  "nom": "Tour de Guip",
+  "ville": "Guipavas",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/tour-de-guip-4583",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt745-trail-de-coutach",
+  "nom": "Trail de Coutach",
+  "ville": "Quissac",
+  "date": "2027-01-31",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-coutach-5963",
+  "devine": [
+   {
+    "url": "https://www.traildecoutach.com/",
+    "titre": "Accueil - Site de traildecoutach !",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " a propos  17 e edition  31 janvier 2027 quis",
+     "utach ouvre la saison le 31 janvier 2027, qui"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1015-trail-de-l-abbaye",
+  "nom": "Trail de l'abbaye",
+  "ville": "Celles-sur-Belle",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-de-labbaye-1",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-de-labbaye-1_qhCZW",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.abbaye-royale-celles.com/",
+    "Abbaye Royale"
+   ],
+   [
+    "https://www.sevre-niortaise.fr/la-sevre-niortaise.html",
+    "Sèvre Niortaise"
+   ],
+   [
+    "https://www.parc-marais-poitevin.fr/",
+    "Marais poitevin"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt791-trail-de-la-crete",
+  "nom": "Trail de la crête",
+  "ville": "Saint Joseph",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-crete-7682",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt766-trail-de-la-double",
+  "nom": "Trail de la double",
+  "ville": "Siorac-de-Ribérac",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-double-890",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt768-trail-de-la-pierre-du-loup",
+  "nom": "Trail de la pierre du loup",
+  "ville": "Sauviat-sur-Vige",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-pierre-du-loup-2018",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt758-trail-des-calanques",
+  "nom": "Trail des calanques",
+  "ville": "Marseille",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-calanques-5972",
+  "devine": [
+   {
+    "url": "https://traildescalanques.fr/",
+    "titre": "Trail des Calanques 2027 | CAF Marseille Provence",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "save the date : dimanche 07 fevrier 2027 --> ",
+     "uvertes a tous les 12 et 13 decembre 2026 , sa",
+     "q save the date dimanche 7 fevrier 2027 la 4",
+     "verture des inscriptions 12 decembre 2026 a 10"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1018-trail-des-couteliers",
+  "nom": "Trail des Couteliers",
+  "ville": "Saint-Rémy-sur-Durolle",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-des-couteliers",
+  "devine": [],
+  "lien": [
+   [
+    "https://stock.adobe.com/fr/contributor/202777719/357680-andre-cuzel?load_type=author&prev_url=detail",
+    "357680 ANDRE CUZEL"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/trail-des-couteliers_K2G76",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.saintremysurdurolle.fr/",
+    "Saint-Rémy-Sur-Durolle"
+   ],
+   [
+    "https://www.parc-livradois-forez.org/",
+    "parc naturel régional Livradois-Forez"
+   ],
+   [
+    "http://www.auvergne-centrefrance.com/geotouring/espaces/lacs/plan-d-eau-des-prades.html",
+    "ac artificiel des Prades"
+   ],
+   [
+    "https://www.auvergne-destination.com",
+    "Auvergne"
+   ],
+   [
+    "https://www.ville-vichy.fr",
+    "Vichy"
+   ],
+   [
+    "https://ville-thiers.fr",
+    "Thiers"
+   ],
+   [
+    "https://ville-thiers.fr/le-musee-de-la-coutellerie/",
+    "musée"
+   ],
+   [
+    "https://www.aop-saintnectaire.com/",
+    "Saint-Nectaire"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt795-trail-des-givres",
+  "nom": "Trail des givrés",
+  "ville": "Ligugé",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-givres-6525",
+  "devine": [
+   {
+    "url": "https://www.trail-des-givres.com/",
+    "titre": "Le Trail des Givrés",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " save the date : du 4 au 6 juin 2027 le t"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt763-trail-des-mouflons",
+  "nom": "Trail des mouflons",
+  "ville": "Cherveix-Cubas",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-mouflons-912",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt769-trail-du-bois-charmant",
+  "nom": "Trail du bois charmant",
+  "ville": "Archingeay",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-du-bois-charmant-7474",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1016-trail-du-veydrac",
+  "nom": "Trail du Veydrac",
+  "ville": "Villeveyrac",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-du-veydrac",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-du-veydrac_fA3z7",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.valmagne.com/",
+    "l’Abbaye de Valmagne"
+   ],
+   [
+    "https://www.herault-tourisme.com/fr/decouvrir/nos-incontournables/etang-de-thau/",
+    "l’Étang de Thau"
+   ],
+   [
+    "https://www.bouzigues.fr/",
+    "Bouzigues"
+   ],
+   [
+    "https://www.ville-pezenas.fr/",
+    "Pézenas"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt792-8-km-pierre-petit",
+  "nom": "8 Km Pierre Petit",
+  "ville": "Le Morne Rouge",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/8-km-pierre-petit-13019",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt789-a-girandulata-di-u-gozzi",
+  "nom": "A girandulata di u Gozzi",
+  "ville": "Afa",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/a-girandulata-di-u-gozzi-6542",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt778-course-de-la-chandeleur",
+  "nom": "Course de la Chandeleur",
+  "ville": "Béziers",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/course-de-la-chandeleur-15596",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1010-course-des-gueules-noires",
+  "nom": "Course des Gueules Noires",
+  "ville": "La Ricamarie",
+  "date": "2027-01-31",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt765-crapahute-des-bas-champs",
+  "nom": "Crapahute des bas champs",
+  "ville": "Herlies",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/crapahute-des-bas-champs-13018",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt783-dark-trail",
+  "nom": "Dark trail",
+  "ville": "Cerny",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/dark-trail-7827",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt773-foulees-moissonnaises",
+  "nom": "Foulées moissonnaises",
+  "ville": "Moisson",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/foulees-moissonnaises-1012",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt782-hard-iden-blanc",
+  "nom": "Hard'iden Blanc",
+  "ville": "Luz-Saint-Sauveur",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/hardiden-blanc-10667",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt794-l-hivernale-du-baigura",
+  "nom": "L'hivernale du baigura",
+  "ville": "Mendionde",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/l-hivernale-du-baigura-1047",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt746-la-capsolid-erre",
+  "nom": "La CapSolid'Erre",
+  "ville": "Doullens",
+  "date": "2027-01-31",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-capsoliderre-18116",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1017-la-foulee-du-foussa",
+  "nom": "La Foulée du Foussa",
+  "ville": "Rognes",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/la-foulee-du-foussa",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/la-foulee-du-foussa_EqBaf",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1014-les-foulees-bessoises",
+  "nom": "Les Foulées Bessoises",
+  "ville": "Besse-sur-Issole",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/les-foulees-bessoises",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/les-foulees-bessoises_qUe3t",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/les4saisonsbesse/",
+    "Les 4 Saisons"
+   ],
+   [
+    "https://provenceweb.fr/f/var/besse/besse.htm",
+    "Besse-sur-Issole"
+   ],
+   [
+    "https://www.la-provence-verte.net/decouvrir/sainte-anastasie-sur-issole.php",
+    "Sainte-Anastasie"
+   ],
+   [
+    "https://www.campslasource.fr/",
+    "Camps-la-Source"
+   ],
+   [
+    "https://www.la-provence-verte.net/decouvrir/provence.php",
+    "Centre-Var"
+   ],
+   [
+    "https://www.coeurduvartourisme.com/decouvrir-bouger/patrimoine-et-traditions/route-des-chapelles-perchees/adirectory/item/287-chapelle-saint-quinis/22-route-des-chapelles-perchees",
+    "Chapelle de Saint Quinis"
+   ],
+   [
+    "https://www.campslasource.fr/decouvrir-bouger/histoire-et-patrimoine/patrimoine/90-la-chapelle-saint-quinis",
+    "Chapelle St Quinis"
+   ],
+   [
+    "https://www.avignon-et-provence.com/tourisme-provence/besse-sur-issole",
+    "Besse-sur-Issole"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt759-trail-blanc-dragonale-givree",
+  "nom": "Trail Blanc \"Dragonale Givrée\"",
+  "ville": "Praz Sur Arly",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-dragonale-givree-15426",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt777-trail-des-cretes",
+  "nom": "Trail des cretes",
+  "ville": "Gréolières",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-cretes-8436",
+  "devine": [
+   {
+    "url": "https://www.traildescretes.com/",
+    "titre": "Traildescretes - Un lieu, un trajet, une destination.",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": []
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt784-trail-des-loupiotes",
+  "nom": "Trail des loupiotes",
+  "ville": "Saint-Paul-lès-Dax",
+  "date": "2027-01-31",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-loupiotes-8898",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt798-trail-du-bessin-de-nuit",
+  "nom": "Trail du Bessin de nuit",
+  "ville": "Le Fresne-Camilly",
+  "date": "2027-02-03",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-du-bessin-de-nuit-9005",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt801-trail-de-la-savane",
+  "nom": "Trail de la savane",
+  "ville": "Saint-Paul",
+  "date": "2027-02-04",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-savane-982",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt802-trail-des-ducs",
+  "nom": "Trail des ducs",
+  "ville": "Montbéliard",
+  "date": "2027-02-04",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-ducs-3773",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt799-tro-maneguen",
+  "nom": "Tro maneguen",
+  "ville": "Guénin",
+  "date": "2027-02-04",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/tro-maneguen-4284",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt800-la-saint-aubanaise",
+  "nom": "La saint-aubanaise",
+  "ville": "Château-Arnoux-Saint-Auban",
+  "date": "2027-02-04",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-saint-aubanaise-6339",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt805-combr-is-hard",
+  "nom": "Combr'is hard",
+  "ville": "Combre",
+  "date": "2027-02-05",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/combr-is-hard-952",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt806-montfort-trail",
+  "nom": "Montfort trail",
+  "ville": "Saint-Laurent-sur-Sèvre",
+  "date": "2027-02-05",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/montfort-trail-8737",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1020-l-hivernale-des-givres",
+  "nom": "L'Hivernale des Givrés",
+  "ville": "Verrières-en-Forez",
+  "date": "2027-02-06",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/l-hivernale-des-givres",
+  "devine": [
+   {
+    "url": "https://hivernaledesgivres.fr/",
+    "titre": "L'Hivernale des Givrés — 6 février 2027, Verrières-en-Forez",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " l'hivernale des givres  6 fevrier 2027, ver",
+     "ation contact s'inscrire 6 fevrier 2027  ver",
+     "tu as reellement courue. 6 fevrier 2027 same",
+     " l'hivernale des givres  6 fevrier 2027  ver"
+    ]
+   }
+  ],
+  "lien": [
+   [
+    "https://www.flickr.com/photos/jmenj/9379992610",
+    "Flickr"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/l-hivernale-des-givres_c9LqN",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.rendezvousenforez.com/patrimoine-culturel/forteresse-medievale-et-chapelle-de-couzan-sail-sous-couzan/",
+    "Château de Couzan"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt820-la-ronde-solidaire-de-la-saint-vincent",
+  "nom": "La ronde solidaire de la Saint Vincent",
+  "ville": "Amboise",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-ronde-solidaire-de-la-saint-vincent-4268",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt828-la-trifouillette-blanche",
+  "nom": "La trifouillette blanche",
+  "ville": "Igny",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-trifouillette-blanche-7912",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1022-raid-des-gabariers",
+  "nom": "Raid des Gabariers",
+  "ville": "Chalvignac",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/raid-des-gabariers",
+  "devine": [
+   {
+    "url": "https://raiddesgabariers.fr/",
+    "titre": "Accueil",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " 2027 - la 30eme. samedi 13 fevrier 2027 a ch"
+    ]
+   }
+  ],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/raid-des-gabariers_bPbW2",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.salers-tourisme.fr/la-cascade-de-salins",
+    "cascades de Salins"
+   ],
+   [
+    "https://www.chateau-pesteils-cantal.com/",
+    "château de Pesteils"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt821-ronde-de-robion",
+  "nom": "Ronde de Robion",
+  "ville": "Robion",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/ronde-de-robion-1086",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt822-t-givree",
+  "nom": "T'Givrée",
+  "ville": "Villerupt",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/tgivree-12146",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1023-trail-blanc-de-la-rosiere",
+  "nom": "Trail Blanc de la Rosière",
+  "ville": "Montvalezan",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/trail-blanc-de-la-rosiere",
+  "devine": [],
+  "lien": [
+   [
+    "https://stock.adobe.com/fr/contributor/207378590/manu-reyboz?load_type=author&prev_url=detail",
+    "Manu Reyboz"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/trail-blanc-de-la-rosiere_HkytC",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt809-trail-des-callunes",
+  "nom": "Trail des callunes",
+  "ville": "Ban-de-Sapt",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-callunes-1024",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt827-val-escapades",
+  "nom": "Val'escapades",
+  "ville": "Vallet",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/valescapades-877",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1019-courir-a-bouillargues",
+  "nom": "Courir à Bouillargues",
+  "ville": "Bouillargues",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/courir-a-bouillargues",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/courir-a-bouillargues_cMgDk",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://pontdugard.fr/fr",
+    "Pont du Gard"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1021-la-dion-xtrem",
+  "nom": "La Dion'XTREM",
+  "ville": "Saint-Denis-de-Jouhet",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/la-dion-xtrem",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/la-dion-xtrem_DnqTN",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.parc-naturel-brenne.fr/",
+    "parc naturel régional de la Brenne"
+   ],
+   [
+    "https://www.chateau-valencay.fr/",
+    "château de Valençay"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt819-open-fast-hiking",
+  "nom": "Open Fast Hiking",
+  "ville": "Biriatou",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/open-fast-hiking-15119",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt830-trail-de-nuit",
+  "nom": "Trail de nuit",
+  "ville": "Laize-Clinchamps",
+  "date": "2027-02-06",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-nuit-10161",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt808-trail-nocturne-du-fresnes-camilly",
+  "nom": "Trail nocturne du Fresnes-Camilly",
+  "ville": "Le Fresne-Camilly",
+  "date": "2027-02-06",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-nocturne-du-fresnes-camilly-5973",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt851-1000d-de-la-foret-de-mervent",
+  "nom": "1000D de la forêt de Mervent",
+  "ville": "Pissotte",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/1000d-de-la-foret-de-mervent-6844",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt810-embusquade-trail",
+  "nom": "Embusquade trail",
+  "ville": "Busque",
+  "date": "2027-02-07",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/embusquade-trail-4304",
+  "devine": [
+   {
+    "url": "https://www.embusquade-trail.fr/",
+    "titre": "Embusquade Trail : courses et randonnées à Busque (81) en février de chaque année",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": []
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt839-foulees-et-trail-des-resistants",
+  "nom": "Foulées et Trail des résistants",
+  "ville": "Manneville-sur-Risle",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/foulees-et-trail-des-resistants-4273",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt837-hendaia-trail",
+  "nom": "Hendaia trail",
+  "ville": "Hendaye",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/hendaia-trail-7819",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt834-la-lrun",
+  "nom": "La lrun",
+  "ville": "Lieuran-lès-Béziers",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-lrun-9430",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt840-la-mazerollaise",
+  "nom": "La mazerollaise",
+  "ville": "Mazerolles",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-mazerollaise-997",
+  "devine": [
+   {
+    "url": "https://www.lamazerollaise.fr/",
+    "titre": "Accueil | Week-End Vélo | GP la Mazerollaise",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "e 3eme edition - 4, 5 et 6 septembre 2026 prog",
+     "se deroulera les 5, 5 et 6 septembre 2026 a ma"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt818-la-trace-des-wolfs",
+  "nom": "La trace des Wolfs",
+  "ville": "Gambais",
+  "date": "2027-02-07",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-trace-des-wolfs-9054",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt861-le-snow-trail-du-queyras",
+  "nom": "Le snow trail du queyras",
+  "ville": "Guillestre",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/le-snow-trail-du-queyras-8889",
+  "devine": [
+   {
+    "url": "https://snowtrailduqueyras.com/",
+    "titre": "Snow Trail du Queyras",
+    "ville": false,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "ture des inscriptions le 15 octobre 2026 sur ",
+     "ow trail du queyras 06 & 07 fevrier 2027 insc",
+     "inscriptions a partir du 15 octobre 2026 sur ",
+     "alites news edition 2027 13 octobre 2026 14 o"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt832-trail-de-chanterac",
+  "nom": "Trail de Chantérac",
+  "ville": "Chantérac",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-chanterac-917",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1120-trail-de-la-double-siorac-de-riberac",
+  "nom": "Trail de la double - Siorac de Riberac",
+  "ville": "Siorac-de-Ribérac",
+  "date": "2027-02-07",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt816-trail-de-mireval",
+  "nom": "Trail de Mireval",
+  "ville": "Mireval",
+  "date": "2027-02-07",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-mireval-4291",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt841-trail-des-2-clochers",
+  "nom": "Trail des 2 Clochers",
+  "ville": "Regnie Durette",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-2-clochers-15434",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt849-trail-des-comtes-de-crehange",
+  "nom": "Trail des comtes de Créhange",
+  "ville": "Créhange",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-comtes-de-crehange-4308",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt836-trail-des-ruthenes",
+  "nom": "Trail des ruthènes",
+  "ville": "Marcillac-Vallon",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-ruthenes-4320",
+  "devine": [
+   {
+    "url": "https://traildesruthenes.wixsite.com/tdr12",
+    "titre": "Trail des Ruthènes | trail",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "il des ruthenes le 20 et 21 fevrier 2027 parc"
+    ]
+   },
+   {
+    "url": "https://traildesruthenes.wixsite.com/tdr12",
+    "titre": "Trail des Ruthènes | trail",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "il des ruthenes le 20 et 21 fevrier 2027 parc"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt860-trail-du-boeuf",
+  "nom": "Trail du boeuf",
+  "ville": "Mèze",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-du-boeuf-8093",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt845-trail-du-phare",
+  "nom": "Trail du phare",
+  "ville": "Éclaron-Braucourt-Sainte-Livière",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-du-phare-8878",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt859-trail-du-ruisseau",
+  "nom": "Trail du ruisseau",
+  "ville": "Chaumes-en-Retz",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-du-ruisseau-6301",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1025-winter-trail-d-alix",
+  "nom": "Winter Trail d'Alix",
+  "ville": "Alix",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/winter-trail-d-alix",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/winter-trail-d-alix_qPgan",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt848-arena-terril-trail",
+  "nom": "Arena Terril Trail",
+  "ville": "Noyelles-sous-Lens",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/arena-terril-trail-15249",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt847-cassel-montagne-d-un-jour",
+  "nom": "Cassel, montagne d'un jour",
+  "ville": "Cassel",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/cassel-montagne-dun-jour-958",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1024-fresn-urban-trail",
+  "nom": "Fresn'Urban Trail",
+  "ville": "Fresnay-sur-Sarthe",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/le-fresnurban-trail",
+  "devine": [],
+  "lien": [
+   [
+    "https://stock.adobe.com/ch_fr/contributor/206504193/maxime?load_type=author&prev_url=detail",
+    "Maxime"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/le-fresnurban-trail_YF2BY",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.petitescitesdecaractere.com/fr/nos-petites-cites-de-caractere/fresnay-sur-sarthe",
+    "petite cité de caractère"
+   ],
+   [
+    "https://www.tourisme-alpesmancelles.fr/",
+    "Alpes Mancelles"
+   ],
+   [
+    "https://www.francebleu.fr/infos/culture-loisirs/fresnay-sur-sarthe-deuxieme-village-prefere-des-francais-1624981622",
+    "deuxième village préféré des Français"
+   ],
+   [
+    "https://museedupatrimoine.fr/chateau-de-fresnay-sur-sarthe-/620.html",
+    "château médiéval"
+   ],
+   [
+    "https://www.tourisme-alpesmancelles.fr/selon-vos-envies/envie-de-nature/les-espaces-naturels-sensibles/le-coteau-des-vignes/",
+    "Coteau des Vignes"
+   ],
+   [
+    "https://www.tourisme-alpesmancelles.fr/offres/musee-de-la-coiffe-fresnay-sur-sarthe-fr-3092566/",
+    "Musée de la Coiffe"
+   ],
+   [
+    "https://auto-ecole-fresnay.com/index.html",
+    "École de conduite Fresnoise - Sébastien Delande"
+   ],
+   [
+    "https://enduranceshop.com/le-mans/",
+    "Endurance Shop - Le Mans"
+   ],
+   [
+    "https://www.go-sport.com/",
+    "GO SPORT"
+   ],
+   [
+    "https://www.credit-agricole.fr/particulier/agence/anjou-maine/fresnay-sur-sarthe-4947.html?utm_source=Google&utm_medium=MyBusiness",
+    "Crédit Agricole Anjou Maine - Fresnay-sur-Sarthe"
+   ]
+  ]
+ },
+ {
+  "id": "evt858-la-gassinoise",
+  "nom": "La gassinoise",
+  "ville": "Gassin",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-gassinoise-4765",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt811-la-run-givree",
+  "nom": "La Run Givrée",
+  "ville": "Saint-André-le-Gaz",
+  "date": "2027-02-07",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-run-givree-15239",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt835-lautrec-trail-nocturne",
+  "nom": "Lautrec Trail Nocturne",
+  "ville": "Lautrec",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/lautrec-trail-nocturne-12956",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt850-trail-de-la-fougere",
+  "nom": "Trail de la fougère",
+  "ville": "Heugas",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-fougere-5977",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt852-trail-di-sampieru",
+  "nom": "Trail di Sampieru",
+  "ville": "Eccica-Suarella",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-di-sampieru-13227",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt844-trail-du-bois-de-tremelin",
+  "nom": "Trail du bois de Trémelin",
+  "ville": "Inzinzac-Lochrist",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-du-bois-de-tremelin-4924",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt833-urban-trail-du-centenaire-du-1er-rec",
+  "nom": "Urban trail du centenaire du 1er Rec",
+  "ville": "Orange",
+  "date": "2027-02-07",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/urban-trail-du-centenaire-du-1er-rec-6340",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt863-boucle-du-piton-des-neiges",
+  "nom": "Boucle du piton des neiges",
+  "ville": "Cilaos 97413",
+  "date": "2027-02-10",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/boucle-du-piton-des-neiges-983",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt865-salta-bartas-de-nuech",
+  "nom": "Salta bartas de nuech",
+  "ville": "Chanac",
+  "date": "2027-02-10",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/salta-bartas-de-nuech-5970",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt864-trail-blanc-de-grendelbruch",
+  "nom": "Trail blanc de grendelbruch",
+  "ville": "Ottrott",
+  "date": "2027-02-10",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-de-grendelbruch-9958",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt868-defi-x-sport-drome",
+  "nom": "Défi X sport drome",
+  "ville": "La Touche",
+  "date": "2027-02-11",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/defi-x-sport-drome-10866",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt866-l-avezanaise",
+  "nom": "L'avezanaise",
+  "ville": "Avezan",
+  "date": "2027-02-11",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/l-avezanaise-987",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1026-la-traversee-du-grand-rieux",
+  "nom": "La Traversée du Grand Rieux",
+  "ville": "Saint-Dizier-Leyrenne",
+  "date": "2027-02-11",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/la-traversee-du-grand-rieux",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.pexels.com/photo/springtime-landscape-in-creuse-france-31628731/",
+    "Pexels"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/la-traversee-du-grand-rieux_vUA7C",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://bourganeuf.fr/",
+    "Bourganeuf"
+   ],
+   [
+    "https://www.tourisme-creuse.com/lac-de-vassiviere/",
+    "Lac de Vassivière"
+   ],
+   [
+    "https://www.tourisme-creuse.com/toute-la-creuse/decouvrir/sites-a-visiter/villes-et-villages-de-caractere/aubusson/",
+    "Aubusson"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt867-trail-blanc-de-l-ours",
+  "nom": "Trail blanc de l’ours",
+  "ville": "Laruns",
+  "date": "2027-02-11",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-blanc-de-lours-9281",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt869-urban-trail-d-auguste",
+  "nom": "Urban trail d'Auguste",
+  "ville": "Orange",
+  "date": "2027-02-11",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/urban-trail-dauguste-7600",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt870-deca-d-escalquens",
+  "nom": "Deca d'Escalquens",
+  "ville": "Escalquens",
+  "date": "2027-02-12",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/deca-descalquens-4296",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt885-trail-de-lavault-sainte-anne-et-montlucon-communaute",
+  "nom": "Trail de Lavault-Sainte-Anne et Montluçon Communauté",
+  "ville": "Lavault-Sainte-Anne",
+  "date": "2027-02-13",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/en/event/trail-of-lavault-ste-anne-and-montlucon-community",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.flickr.com/photos/oeil-de-verre/48181494972",
+    "Flickr"
+   ],
+   [
+    "https://www.mytrails.com/en/events/trail-of-lavault-ste-anne-and-montlucon-community_UpFPU",
+    "View on MyTrails.com"
+   ],
+   [
+    "https://www.montlucon.com/",
+    "Montluçon"
+   ],
+   [
+    "https://www.thermes-neris.com/",
+    "thermal baths of Néris-les-Bains"
+   ],
+   [
+    "https://www.paleopolis-parc.com/",
+    "Paléopolis in Gannat"
+   ],
+   [
+    "https://www.instagram.com/finishers/",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1027-authentic-barjots-trail",
+  "nom": "Authentic Barjots Trail",
+  "ville": "Pujols",
+  "date": "2027-02-13",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/authentic-barjots-trail",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/authentic-barjots-trail_D38wV",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.saint-emilion-tourisme.com/fr/",
+    "Saint-Émilion"
+   ],
+   [
+    "https://www.libourne.fr/",
+    "Libourne"
+   ],
+   [
+    "https://www.castillonlabataille.fr/",
+    "Castillon-la-Bataille"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1121-foulees-nocturnes-en-montagne-noire",
+  "nom": "Foulees Nocturnes en Montagne Noire",
+  "ville": "Labruguière",
+  "date": "2027-02-13",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1028-saint-valentin-forever-run",
+  "nom": "Saint Valentin Forever Run",
+  "ville": "Saint-Germain-en-Laye",
+  "date": "2027-02-13",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/course/saint-valentin-forever-run",
+  "devine": [],
+  "lien": [
+   [
+    "https://foreverrun.fr",
+    "St valentin forever run"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/saint-valentin-forever-run_6bmGW",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.saintgermainenlaye.fr/",
+    "Saint-Germain-en-Laye"
+   ],
+   [
+    "https://musee-archeologienationale.fr/",
+    "Château de Saint-Germain-en-Laye"
+   ],
+   [
+    "https://www.marlyleroi.fr/For%C3%AAt-de-Marly/77/",
+    "forêt de Marly"
+   ],
+   [
+    "https://www.chateauversailles.fr/",
+    "Palais de Versailles"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1122-m-trail-3",
+  "nom": "M'trail 3",
+  "ville": "Mézidon Vallée d'Auge",
+  "date": "2027-02-14",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1123-trail-cote-sauvage-14-fevrier",
+  "nom": "Trail Côte Sauvage 14 février",
+  "ville": "La Tremblade",
+  "date": "2027-02-14",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1173-les-pieds-dans-l-buru",
+  "nom": "Les Pieds dans l'Buru",
+  "ville": "La Cropte",
+  "date": "2027-02-20",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/les-pieds-dans-l-buru",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/les-pieds-dans-l-buru_mL2A7",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/p/Graines-denfants-100063644979346/?_rdr",
+    "Graines d'Enfants"
+   ],
+   [
+    "https://www.levasiondessens.com/a-laval-sur-les-traces-du-douanier-rousseau/#:~:text=Laval%2C%20chef%2Dlieu%20de%20la,de%20l",
+    "Cité du Douanier Rousseau"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1124-ultra-tour-des-cotes-d-armor",
+  "nom": "Ultra Tour des Cotes d'Armor",
+  "ville": "Lannion",
+  "date": "2027-02-28",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt887-cottenchy-trail-aventure",
+  "nom": "Cottenchy Trail Aventure",
+  "ville": "Cottenchy",
+  "date": "2027-03-06",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/en/event/cottenchy-trail",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/en/events/cottenchy-trail_VgGpn",
+    "View on MyTrails.com"
+   ],
+   [
+    "https://www.athle.fr/asp.net/main.html/html.aspx?htmlid=153",
+    "and a qualifier for the French championships"
+   ],
+   [
+    "https://www.marmiton.org/recettes/recette_ficelle-picarde-la-vraie_166355.aspx",
+    "ficelle picarde"
+   ],
+   [
+    "https://www.cuisineaz.com/recettes/flamiche-aux-poireaux-41502.aspx",
+    "leek flamiche"
+   ],
+   [
+    "https://www.athle.fr/pdf/docffa/GUIDE_LABEL_RUNNING25.pdf",
+    "Labeled Bronze FFA"
+   ],
+   [
+    "http://lhdfa.athle.fr/asp.net/espaces.html/html.aspx?id=47703",
+    "Nordic Challenge of Hauts-de-France"
+   ],
+   [
+    "https://pps.athle.fr",
+    "https://pps.athle.fr"
+   ],
+   [
+    "https://www.instagram.com/finishers/",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1125-intrail-muros",
+  "nom": "Intrail-Muros",
+  "ville": "Saint-Malo",
+  "date": "2027-03-06",
+  "statut": "official",
+  "site": null,
+  "devine": [
+   {
+    "url": "https://www.intrailmuros.com/",
+    "titre": "intrail muros saint malo",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": []
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1126-trail-des-grands-couteliers",
+  "nom": "Trail des Grands Couteliers",
+  "ville": "Nontron",
+  "date": "2027-03-06",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1181-forez-trails",
+  "nom": "Forez Trails",
+  "ville": "Augerolles",
+  "date": "2027-03-07",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/forez-trails",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/forez-trails_vgLKV",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.chateau-aulteribe.fr/",
+    "château d’Aulteribe"
+   ],
+   [
+    "https://www.richarddebas.fr/",
+    "Moulin à papier Richard de Bas"
+   ],
+   [
+    "https://coutelleriedethiers.fr",
+    "coutellerie de Thiers"
+   ],
+   [
+    "https://www.clermontmetropole.eu/bouger-se-divertir/le-dynamisme-culturel/les-musees-de-clermont-auvergne-metropole/marq-musee-dart-roger-quilliot/",
+    "Musée d’Art Roger-Quilliot"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1127-saint-e-trail",
+  "nom": "Saint E Trail",
+  "ville": "Saint-Évarzec",
+  "date": "2027-03-07",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1128-trail-des-chataigniers",
+  "nom": "Trail des Châtaigniers",
+  "ville": "Beynat",
+  "date": "2027-03-07",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1129-roc-han-tour",
+  "nom": "Roc'han Tour",
+  "ville": "Rohan",
+  "date": "2027-03-14",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1130-trail-du-pays-des-fous",
+  "nom": "Trail du Pays des Fous",
+  "ville": "Saint-Senoux",
+  "date": "2027-03-14",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1131-trail-vilin",
+  "nom": "Trail Vilin",
+  "ville": "Lampaul-Guimiliau",
+  "date": "2027-03-14",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1188-le-trail-des-galopins",
+  "nom": "Le Trail des Galopins",
+  "ville": "Soulac-sur-Mer",
+  "date": "2027-03-20",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/le-trail-des-galopins",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/le-trail-des-galopins_RYrKL",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.mairie-soulac.fr/activites/touristiques/plages/",
+    "plage de Soulac"
+   ],
+   [
+    "https://www.gironde-tourisme.com/patrimoine-culturel/basilique-notre-dame-de-la-fin-des-terres/",
+    "basilique Notre-Dame-de-la-Fin-des-Terres"
+   ],
+   [
+    "https://www.guide-bordeaux-gironde.com/fr/tourisme/decouvrir/sites-touristiques/sites-naturels/le-verdon-sur-mer-530/la-pointe-de-grave-5584.html",
+    "pointe de Grave"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1132-trail-des-3-chapelles",
+  "nom": "Trail des 3 Chapelles",
+  "ville": "Bains-sur-Oust",
+  "date": "2027-03-20",
+  "statut": "official",
+  "site": null,
+  "devine": [
+   {
+    "url": "https://trail3chapelles.fr/",
+    "titre": "TRAIL DES 3 CHAPELLES – Trail 2027 – Samedi 20 mars",
+    "ville": false,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "lles se deroulera samedi 20 mars 2027 ! le"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1195-les-foulees-de-bussiere-poitevine",
+  "nom": "Les Foulées de Bussière-Poitevine",
+  "ville": "Val-d'Oire-et-Gartempe",
+  "date": "2027-03-21",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/les-foulees-de-bussiere-poitevine",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.marathons.com/fr/events/les-foulees-de-bussiere-poitevine_pNMje",
+    "Voir sur Marathons.com"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/les-foulees-de-bussiere-poitevine_pNMje",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.montmorillon.fr/",
+    "Montmorillon, la Cité de l'Écrit"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1197-trail-d-orsan",
+  "nom": "Trail d'Orsan",
+  "ville": "Orsan",
+  "date": "2027-03-21",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/trail-d-orsan",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-d-orsan_LqjHu",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.provenceoccitane.com/destinations/goudargues/",
+    "Goudargues"
+   ],
+   [
+    "https://www.chartreuse-de-valbonne.com",
+    "la chartreuse de Valbonne"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1133-trail-de-la-flora",
+  "nom": "Trail de la Flora",
+  "ville": "Saint-Alban",
+  "date": "2027-03-21",
+  "statut": "official",
+  "site": null,
+  "devine": [
+   {
+    "url": "https://www.traildelaflora.fr/",
+    "titre": "Site Officiel du Trail de la Flora",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "cebook trail de la flora 29 mars 2026 trai",
+     "s 2026 trail de la flora 29 mars 2026 nouv",
+     " de la flora le dimanche 29 mars 2026 aura"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1134-trail-de-la-forge",
+  "nom": "Trail de la Forge",
+  "ville": "Martigné-Ferchaud",
+  "date": "2027-03-21",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1196-trail-retournacois",
+  "nom": "Trail Retournacois",
+  "ville": "Retournac",
+  "date": "2027-03-21",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/trail-retournacois",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-retournacois_HdM62",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.rochebaron.org/",
+    "Château de Rochebaron"
+   ],
+   [
+    "https://www.tourisme-brioudesudauvergne.fr/patrimoine/la-basilique-saint-julien-trois-etoiles-au-guide-vert-michelin/",
+    "Basilique Saint-Julien de Brioude"
+   ],
+   [
+    "https://www.onf.fr/foret-exception/aigoual-foret-dexception/%2B/884::aigoual-foret-dexception-la-foret-retrouvee.html",
+    "forêt de l'Aigoual"
+   ],
+   [
+    "https://www.lepuyenvelay-tourisme.fr/",
+    "Le Puy-en-Velay"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1200-la-henvicoise",
+  "nom": "La Henvicoise",
+  "ville": "Henvic",
+  "date": "2027-03-22",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/la-henvicoise",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/la-henvicoise_GAQRd",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.baiedemorlaix.bzh/fr/",
+    "Baie de Morlaix"
+   ],
+   [
+    "https://www.morlaix.bzh/",
+    "Morlaix"
+   ],
+   [
+    "https://chateaudutaureau.bzh/",
+    "Château du Taureau"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt890-la-triquerie-run",
+  "nom": "La Triquerie Run",
+  "ville": "Hautvillers-Ouville",
+  "date": "2027-03-25",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-triquerie-run-9359",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1135-trail-entre-mer-et-terre",
+  "nom": "Trail entre Mer et Terre",
+  "ville": "Ploemeur",
+  "date": "2027-03-27",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1202-poker-trail-mont-garrot",
+  "nom": "Poker Trail Mont Garrot",
+  "ville": "Saint-Suliac",
+  "date": "2027-03-27",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/poker-trail-mont-garrot",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/poker-trail-mont-garrot_VYCUt",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.saint-malo-tourisme.com/offres/le-mont-garrot-et-les-pointes-de-garel-et-du-puits-saint-suliac-fr-3646380/",
+    "Mont Garrot"
+   ],
+   [
+    "https://www.facebook.com/mariomimoasso?__cft__[0]=AZVftUKDUcNizlgPvZgPT15sLaEzjOGs6EYauiolkpPEgeyGyMBKXvj75MT3ollYzyO2cuOFUADOuar30vhovobiFRV4mBVHbeyIjoX70IW-8n_oR34za9iU_p5VbLOUIHbc_OD1GcL1L1QM_PhdhmKlckAkFQgre1TbGIEInqsMjQRebjsg5psryDi84EpbKlw&__tn__=-]K-y-R",
+    "Association Mario & Mimo"
+   ],
+   [
+    "https://www.facebook.com/leucemieespoir35",
+    "Leucémie Espoir 35"
+   ],
+   [
+    "https://www.natura2000.fr/",
+    "Natura 2000"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1136-trail-la-trace",
+  "nom": "Trail La Trace",
+  "ville": "Trégunc",
+  "date": "2027-03-28",
+  "statut": "official",
+  "site": null,
+  "devine": [
+   {
+    "url": "https://trailtrace.org/",
+    "titre": "trailtrace.org",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": []
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1204-les-foulees-des-p-tites-mains",
+  "nom": "Les Foulées des P'tites Mains",
+  "ville": "Moncley",
+  "date": "2027-03-29",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/les-foulees-des-p-tites-mains",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/les-foulees-des-p-tites-mains_6e8CD",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.besancon.fr/",
+    "Besançon"
+   ],
+   [
+    "https://www.citadelle.com/",
+    "Citadelle"
+   ],
+   [
+    "https://doubsplaisance.com/le-circuit-de-la-boucle/",
+    "Boucle du Doubs"
+   ],
+   [
+    "https://quingey.fr/",
+    "Quingey"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1137-trail-urbain-7-d-honneur",
+  "nom": "Trail Urbain 7 d'honneur",
+  "ville": "Château-Gontier-sur-Mayenne",
+  "date": "2027-03-29",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1359-course-du-chateau-du-faucon",
+  "nom": "Course du Château du Faucon",
+  "ville": "Donchery",
+  "date": "2027-04-03",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/course-du-chateau-du-faucon-18380",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1356-ti-trail-de-guer",
+  "nom": "Ti Trail de Guer",
+  "ville": "Guer",
+  "date": "2027-04-03",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/ti-trail-de-guer-15476",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1139-trail-de-l-aber-wrach",
+  "nom": "Trail de l'Aber Wrach",
+  "ville": "Le Folgoët",
+  "date": "2027-04-03",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1206-trail-des-collines-normandes",
+  "nom": "Trail des Collines Normandes",
+  "ville": "Condé-en-Normandie",
+  "date": "2027-04-03",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/trail-des-collines-normandes",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-des-collines-normandes_FFkAf",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.pont-douilly.com/",
+    "Pont-d’Ouilly"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1357-trail-du-dahu",
+  "nom": "Trail du dahu",
+  "ville": "Saint-Mars-la-Brière",
+  "date": "2027-04-03",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-du-dahu-7206",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1138-ultra-trail-de-l-ile-d-oleron",
+  "nom": "Ultra Trail de l'île d'Oléron",
+  "ville": "Le Château-d'Oléron",
+  "date": "2027-04-03",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1140-ar-meilhou-glaz-trail-kemper",
+  "nom": "Ar Meilhou Glaz Trail - Kemper",
+  "ville": "Quimper",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1404-argen-trail",
+  "nom": "Argen'trail",
+  "ville": "Argenteuil",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/argen-trail-13404",
+  "devine": [
+   {
+    "url": "https://www.argentrail.com/",
+    "titre": "COURSES | argentrail",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " through the menu items. 25 juillet 2027 actu",
+     "gentrail se deroulera le 25 juillet 2027. pou",
+     "gentrail se deroulera le 19 juillet 2026. res"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1402-course-nature-des-battages",
+  "nom": "Course Nature des Battages",
+  "ville": "Montréverd",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/course-nature-des-battages-15865",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1209-fete-du-trail",
+  "nom": "Fête du trail",
+  "ville": "Vinzieux",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/fete-du-trail",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/fete-du-trail_rKyTA",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.vinzieux.fr/",
+    "Vinzieux"
+   ],
+   [
+    "https://www.cavedetain.com/fr/",
+    "Cave de Tain"
+   ],
+   [
+    "https://www.parc-naturel-pilat.fr/",
+    "Parc Naturel Régional du Pilat"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1303-kilometre-vertical-de-saint-martin-vesubie",
+  "nom": "Kilomètre Vertical de Saint-Martin-Vésubie",
+  "ville": "Saint-Martin-Vésubie",
+  "date": "2027-04-04",
+  "statut": "estimated",
+  "site": "https://www.finishers.com/en/event/vertical-kilometer-saint-martin-vesubie",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/en/events/vertical-kilometer-saint-martin-vesubie_A8vwA",
+    "View on MyTrails.com"
+   ],
+   [
+    "https://www.mercantour-parcnational.fr/fr",
+    "Mercantour National Park"
+   ],
+   [
+    "https://www.saintmartinvesubie.fr/activites/pole-sport-montagne.html",
+    "Spa Vesubia Mountain Park"
+   ],
+   [
+    "https://www.instagram.com/finishers/",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1365-la-roquelongue",
+  "nom": "La Roquelongue",
+  "ville": "Saint-André-de-Roquelongue",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-roquelongue-17651",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1379-les-delices-de-l-ursuia",
+  "nom": "Les délices de l'ursuia",
+  "ville": "Hasparren",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/les-delices-de-l-ursuia-6109",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1391-les-virees-chapelaines",
+  "nom": "Les Virees Chapelaines",
+  "ville": "La Chapelle-sur-Erdre",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/les-virees-chapelaines-18413",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1398-rando-des-agnelets",
+  "nom": "Rando des Agnelets",
+  "ville": "Agneaux",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/rando-des-agnelets-17189",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1384-trail-de-la-marmotte-mi-cerise-mi-raisin",
+  "nom": "Trail de la Marmotte Mi-cerise Mi-Raisin",
+  "ville": "Jussy",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-marmotte-mi-cerise-mi-raisin-18368",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1141-trail-de-la-vezere",
+  "nom": "Trail de la Vézère",
+  "ville": "Montignac-Lascaux",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1397-trail-des-clochers-du-razes",
+  "nom": "Trail des clochers du Razes",
+  "ville": "Malviès",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-clochers-du-razes-15727",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1366-trail-du-bois-de-bressac",
+  "nom": "Trail du Bois de Bressac",
+  "ville": "Saint-Lager-Bressac",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-du-bois-de-bressac-18365",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1368-trail-du-glacier",
+  "nom": "Trail du Glacier",
+  "ville": "Saint-Paul",
+  "date": "2027-04-04",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-du-glacier-18412",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1142-course-nature-des-coevrons-cnc",
+  "nom": "Course Nature des Coëvrons - CNC",
+  "ville": "Mézangers",
+  "date": "2027-04-10",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1416-la-montbazonnaise",
+  "nom": "La Montbazonnaise",
+  "ville": "Montbazon",
+  "date": "2027-04-10",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-montbazonnaise-18373",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1430-le-vallion",
+  "nom": "Le vallion",
+  "ville": "Saint-Jouan-des-Guérets",
+  "date": "2027-04-10",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/le-vallion-9351",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1427-trail-cotellois",
+  "nom": "Trail Côtellois",
+  "ville": "Pouillé-les-Côteaux",
+  "date": "2027-04-10",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-cotellois-17921",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1459-boucle-rose",
+  "nom": "Boucle rose",
+  "ville": "Cavaillon",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/boucle-rose-8097",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1143-course-nature-aventuroueil",
+  "nom": "Course Nature Aventuroueil",
+  "ville": "Arquenay",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1464-h2o-trail-de-ville-en-fermes",
+  "nom": "H2o trail - de ville en fermes",
+  "ville": "Le Puy-en-Velay",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/h2o-trail-de-ville-en-fermes-13469",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1438-l-ekitrail-de-la-frange-verte",
+  "nom": "L'EkiTrail de la Frange Verte",
+  "ville": "Échirolles",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/lekitrail-de-la-frange-verte-18791",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1475-la-traversee-du-grand-rieux",
+  "nom": "La traversée du grand Rieux",
+  "ville": "Saint-Dizier-Masbaraud",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-traversee-du-grand-rieux-4698",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1217-la-veroise",
+  "nom": "La Veroise",
+  "ville": "Ver-sur-Mer",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/la-veroise",
+  "devine": [],
+  "lien": [
+   [
+    "https://pixnio.com/fr/nature-paysages/cote-fr/plage-eau-ocean-mer-rivage-ciel-bleu-nuage-rivage-cote-littoral",
+    "Pixnio"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/la-veroise_VvPzV",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.helloasso.com/associations/la-veroise",
+    "La Veroise"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1439-le-trail-5-3-de-louverne",
+  "nom": "Le TRAIL 5.3 de Louverné",
+  "ville": "Louverné",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/le-trail-53-de-louverne-18661",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1144-rando-trail-ape-plounevezel",
+  "nom": "Rando-Trail APE plounevezel",
+  "ville": "Plounevézel",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1465-trail-de-saint-gervais-d-auvergne",
+  "nom": "Trail de Saint-Gervais-d'Auvergne",
+  "ville": "Saint-Gervais-d'Auvergne",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-saint-gervais-dauvergne-18680",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1468-trail-dels-monts",
+  "nom": "Trail Dels Monts",
+  "ville": "Villelongue-dels-Monts",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-dels-monts-18404",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1448-trail-des-ananas",
+  "nom": "Trail des Ananas",
+  "ville": "Saint-Denis",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-ananas-18415",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1460-trail-des-carminions",
+  "nom": "Trail des Carminions",
+  "ville": "Chermignac",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-carminions-15952",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt892-trail-des-zikos",
+  "nom": "Trail des Zikos",
+  "ville": "Airaines",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/en/trail/somme",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1451-urban-trail-des-faluns",
+  "nom": "Urban Trail des Faluns",
+  "ville": "Doué-en-Anjou",
+  "date": "2027-04-11",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/urban-trail-des-faluns-18416",
+  "devine": [
+   {
+    "url": "https://urbantraildesfaluns.com/",
+    "titre": "Urban Trail des Faluns 2027 – Trail à Doué-en-Anjou",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "rban trail des faluns le 11 avril 2027, dou",
+     "m'inscris rendez-vous le 11 avril 2027 ! jo",
+     "ns aura lieu le dimanche 11 avril 2027 a do",
+     "s est possible le samedi 10 avril 2027, de "
+    ]
+   },
+   {
+    "url": "https://urbantraildesfaluns.com/",
+    "titre": "Urban Trail des Faluns 2027 – Trail à Doué-en-Anjou",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "rban trail des faluns le 11 avril 2027, dou",
+     "m'inscris rendez-vous le 11 avril 2027 ! jo",
+     "ns aura lieu le dimanche 11 avril 2027 a do",
+     "s est possible le samedi 10 avril 2027, de "
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt893-bikal-trail",
+  "nom": "Bikal Trail",
+  "ville": "L'Étoile",
+  "date": "2027-04-11",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/bikal-trail-10940",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1145-coudr-trail",
+  "nom": "Coudr'Trail",
+  "ville": "Coudrecieux",
+  "date": "2027-04-17",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1483-malherbe-urban-trail",
+  "nom": "Malherbe Urban Trail",
+  "ville": "Caen",
+  "date": "2027-04-17",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/malherbe-urban-trail-16604",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1147-trail-by-apiruntour",
+  "nom": "TRAIL by Apiruntour",
+  "ville": "Liffré",
+  "date": "2027-04-17",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1146-trail-des-sapeurs-pompiers-de-contes",
+  "nom": "Trail des Sapeurs-Pompiers de Contes",
+  "ville": "Contes",
+  "date": "2027-04-17",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1509-breizh-oxygene-trail",
+  "nom": "Breizh oxygene trail",
+  "ville": "Plounéventer",
+  "date": "2027-04-18",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/breizh-oxygene-trail-13468",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt894-la-grivesnoise",
+  "nom": "La Grivesnoise",
+  "ville": "Grivesnes",
+  "date": "2027-04-18",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-grivesnoise-13387",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1148-trail-de-l-hippodrome",
+  "nom": "Trail de l'Hippodrome",
+  "ville": "Montignac-Charente",
+  "date": "2027-04-18",
+  "statut": "official",
+  "site": null,
+  "devine": [
+   {
+    "url": "https://www.traildelhippodrome.fr/",
+    "titre": "Trail de l'Hippodrome",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "contacter inscription le 18 avril 2027 , lh"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1149-trail-du-moulin-de-la-mer",
+  "nom": "Trail du moulin de la mer",
+  "ville": "Matignon",
+  "date": "2027-04-18",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt895-l-epy-trail",
+  "nom": "L'Epy Trail",
+  "ville": "Épehy",
+  "date": "2027-04-18",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/lepy-trail-9130",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1515-lasaintmartinoise",
+  "nom": "Lasaintmartinoise",
+  "ville": "Saint-Martin-Belle-Roche",
+  "date": "2027-04-23",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/lasaintmartinoise-15485",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1536-fred-o-trail",
+  "nom": "Fred’o Trail",
+  "ville": "Caugé",
+  "date": "2027-04-24",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/fredo-trail-16447",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1539-trail-de-caden",
+  "nom": "Trail de Caden",
+  "ville": "Caden",
+  "date": "2027-04-24",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-caden-15579",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1525-trail-de-la-vallee-des-fresques",
+  "nom": "Trail de La Vallée des Fresques",
+  "ville": "Saint-Savin",
+  "date": "2027-04-24",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-vallee-des-fresques-16440",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1531-trail-des-grands-lacs",
+  "nom": "Trail des grands lacs",
+  "ville": "Parentis-en-Born",
+  "date": "2027-04-24",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-grands-lacs-18409",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1592-fest-ytrail",
+  "nom": "Fest'ytrail",
+  "ville": "Saint Yvoine",
+  "date": "2027-04-25",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/festytrail-18379",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1556-gwened-avantur",
+  "nom": "Gwened'Avantur",
+  "ville": "Vannes",
+  "date": "2027-04-25",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/gwened-avantur-1007",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1591-trail-de-la-micheline",
+  "nom": "Trail de La Micheline",
+  "ville": "Saint Barnabe",
+  "date": "2027-04-25",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-micheline-18378",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1560-trail-des-fondeurs",
+  "nom": "Trail des fondeurs",
+  "ville": "Port-Brillet",
+  "date": "2027-04-25",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-fondeurs-10476",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt896-trail-des-poeres",
+  "nom": "Trail des Poères",
+  "ville": "Marcelcave",
+  "date": "2027-04-25",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-poeres-10280",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1548-trail-du-bout-de-la-rade",
+  "nom": "Trail du Bout de la Rade",
+  "ville": "Logonna-Daoulas",
+  "date": "2027-04-25",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-du-bout-de-la-rade-18669",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1546-trail-du-gres",
+  "nom": "Trail du Gres",
+  "ville": "Saint-Étienne-du-Grès",
+  "date": "2027-04-25",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-du-gres-16308",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1150-trail-team-du-pelem-ttp",
+  "nom": "Trail Team du Pélem - TTP",
+  "ville": "Saint-Nicolas-du-Pélem",
+  "date": "2027-04-25",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt897-trail-des-muches",
+  "nom": "Trail des Muches",
+  "ville": "Talmas",
+  "date": "2027-04-25",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-muches-15937",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1151-urban-trail-de-villedieu-les-poeles",
+  "nom": "URBAN TRAIL de Villedieu les poêles",
+  "ville": "Villedieu-les-Poêles-Rouffigny",
+  "date": "2027-04-30",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1810-course-nature-du-brin-d-aillet",
+  "nom": "Course nature du brin d'aillet",
+  "ville": "Sireuil",
+  "date": "2027-05-01",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/course-nature-du-brin-d-aillet",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/course-nature-du-brin-d-aillet_MfAQc",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.chateau-la-rochefoucauld.com/",
+    "Château de La Rochefoucauld"
+   ],
+   [
+    "https://www.pnr-perigord-limousin.fr/",
+    "Parc Naturel Régional Périgord Limousin"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1154-la-backyard-de-la-presqu-ile",
+  "nom": "La Backyard de la Presqu'ile",
+  "ville": "Pénestin",
+  "date": "2027-05-01",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1620-la-course-des-balcons",
+  "nom": "La Course des Balcons",
+  "ville": "Morestel",
+  "date": "2027-05-01",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-course-des-balcons-16458",
+  "devine": [
+   {
+    "url": "https://course-des-balcons.fr/",
+    "titre": "Course des Balcons",
+    "ville": false,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " resultats 2026 dimanche 14 novembre 2027 depa"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1618-la-tkvix",
+  "nom": "La TKVix",
+  "ville": "Brandivy",
+  "date": "2027-05-01",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-tkvix-18421",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1615-tic-tac-trail",
+  "nom": "Tic tac trail",
+  "ville": "Poitiers",
+  "date": "2027-05-01",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/tic-tac-trail-13548",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1152-trail-des-landes-du-loup",
+  "nom": "Trail des landes du loup",
+  "ville": "Cournon",
+  "date": "2027-05-01",
+  "statut": "official",
+  "site": null,
+  "devine": [
+   {
+    "url": "https://www.traildeslandesduloup.fr/",
+    "titre": "Accueil | Trail Des Landes Du Loup 🐺Cournon",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": []
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1612-trail-du-vouan",
+  "nom": "Trail du vouan",
+  "ville": "Viuz-en-Sallaz",
+  "date": "2027-05-01",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-du-vouan-13363",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1153-trails-de-la-truyere",
+  "nom": "Trails de la Truyère",
+  "ville": "Neuvéglise-sur-Truyère",
+  "date": "2027-05-01",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt899-trail-des-gros-chenes",
+  "nom": "Trail des Gros Chênes",
+  "ville": "Ô-de-Selle",
+  "date": "2027-05-02",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-des-gros-chenes-1215",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1625-trail-des-mouillotins",
+  "nom": "Trail des Mouillotins",
+  "ville": "Pommerieux",
+  "date": "2027-05-02",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-mouillotins-18464",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt900-la-mesniloise",
+  "nom": "La Mesniloise",
+  "ville": "Mesnil-Bruntel",
+  "date": "2027-05-05",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-mesniloise-9413",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1813-nogarun",
+  "nom": "Nogarun",
+  "ville": "Nogaro",
+  "date": "2027-05-06",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/nogarun",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/nogarun_3hVKd",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1637-trail-de-la-langoustine",
+  "nom": "Trail de la langoustine",
+  "ville": "Loctudy",
+  "date": "2027-05-06",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-la-langoustine-18423",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1156-backyard-de-locastel",
+  "nom": "Backyard de Locastel",
+  "ville": "Inzinzac-Lochrist",
+  "date": "2027-05-08",
+  "statut": "official",
+  "site": null,
+  "devine": [
+   {
+    "url": "https://backyarddelocastel.fr/",
+    "titre": "Backyard de Locastel 2027 | Backyard en Bretagne (56)",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "ckyard en bretagne  8 et 9 mai 2027  inz",
+     "ackyard de locastel 8 et 9 mai 2027  inz"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1651-blanzynoise",
+  "nom": "Blanzynoise",
+  "ville": "Montceau-les-Mines",
+  "date": "2027-05-08",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/blanzynoise-10881",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1155-perigord-grand-trail",
+  "nom": "Perigord Grand Trail",
+  "ville": "Lalinde",
+  "date": "2027-05-08",
+  "statut": "official",
+  "site": null,
+  "devine": [
+   {
+    "url": "https://www.perigordgrandtrail.com/",
+    "titre": "Périgord Grand Trail • Ultra, Trail, Traces et rando en Dordogne",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "erigord grand trail 2027 8 mai 2027 deve",
+     "les trails date : samedi 08 mai 2027 type",
+     "oir nos actualites. news 9 septembre 2026 les ",
+     "riptions 2027 ouvrent le 15 novembre 2026 read"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1643-royans-vercors-trail",
+  "nom": "Royans Vercors Trail",
+  "ville": "Saint Jean En Royans",
+  "date": "2027-05-08",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/royans-vercors-trail-15498",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1652-trail-de-pen-mur",
+  "nom": "Trail de pen mur",
+  "ville": "Muzillac",
+  "date": "2027-05-08",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-pen-mur-12426",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1157-trail-des-gens-bons",
+  "nom": "Trail des Gens Bons",
+  "ville": "Ryes",
+  "date": "2027-05-09",
+  "statut": "official",
+  "site": null,
+  "devine": [
+   {
+    "url": "https://traildesgensbons.com/",
+    "titre": "Trail des Gens-Bons (Ryes 14) - Accueil",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "preuves compte a rebours 9 mai 2027  rye",
+     "s : la gens-bave - trail 9 mai 2027 comp",
+     " la gens-bonneau - trail 9 mai 2027 comp",
+     "la gens-bonnette - trail 9 mai 2027 comp"
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt1664-trail-et-marche-nordique-des-3-clochers",
+  "nom": "Trail et marche nordique des 3 clochers",
+  "ville": "Plumergat",
+  "date": "2027-05-09",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-et-marche-nordique-des-3-clochers-12457",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt901-la-carolus",
+  "nom": "La Carolus",
+  "ville": "Heilly",
+  "date": "2027-05-09",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-carolus-657",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1234-l-integrale-de-riquet",
+  "nom": "L'intégrale de Riquet",
+  "ville": "Toulouse",
+  "date": "2027-05-14",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/l-integrale-de-riquet",
+  "devine": [
+   {
+    "url": "https://integralederiquet.fr/",
+    "titre": "L'Intégrale de Riquet — 245 km le long du canal du Midi",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     " le paiement. cloture le 14 avril 2027. voi"
+    ]
+   }
+  ],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/l-integrale-de-riquet_Db2Ap",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.toulouse-tourisme.com/activite/le-capitole-hotel-de-ville/",
+    "Place du Capitole"
+   ],
+   [
+    "https://jacobins.toulouse.fr/fr/",
+    "Couvent des Jacobins"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1678-barlatrail",
+  "nom": "Barlatrail",
+  "ville": "Barles",
+  "date": "2027-05-15",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/barlatrail-16527",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt902-les-doullennaises",
+  "nom": "Les Doullennaises",
+  "ville": "Doullens",
+  "date": "2027-05-15",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/les-doullennaises-7702",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1236-tourne-en-bouc",
+  "nom": "Tourne en Bouc",
+  "ville": "Neuillé-Pont-Pierre",
+  "date": "2027-05-15",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/tourne-en-bouc",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/tourne-en-bouc_RwhPV",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.letrot.com/hippodromes/neuille-pont-pierre/3702",
+    "hippodrome de Poillé"
+   ],
+   [
+    "https://www.facebook.com/p/association-Dans-ma-bulle-61557275070781/",
+    "Dans ma bulle"
+   ],
+   [
+    "https://www.marathons.com/double-face/courir-pour-vivre-franck-derrien-marathonien-et-porteur-du-syndrome-dasperger/",
+    "Franck Derrien"
+   ],
+   [
+    "https://www.chambord.org/fr/",
+    "Chambord"
+   ],
+   [
+    "https://www.chenonceau.com/",
+    "Chenonceau"
+   ],
+   [
+    "https://www.fondation-patrimoine.org/les-projets/oeuvres-du-musee-du-compagnonnage-a-tours/72995?utm_source=gads&utm_medium=search&utm_campaign=ekads-dsa&utm_id=IN2025PBL-002339&campaignReferralId=IN2025PBL-002339&gad_source=1&gad_campaignid=22693191084&gbraid=0AAAAADkQxtkNnXwhKNwXIFeo4wo3CKXN_&gclid=CjwKCAiAj8LLBhAkEiwAJjbY7xxR2RUi9q1-fREG3jXCIBwwsPKl1XXh8YcVqNkBi1xFerOeAypbIRoC7OgQAvD_BwE",
+    "musée du Compagnonnage"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1158-trail-du-belvedere",
+  "nom": "trail du Belvédère",
+  "ville": "Chemiré-le-Gaudin",
+  "date": "2027-05-15",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt903-la-mesniloise-nocturne",
+  "nom": "La Mesniloise Nocturne",
+  "ville": "Mesnil-Bruntel",
+  "date": "2027-05-16",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-mesniloise-nocturne-9552",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1701-la-ronde-du-malepere",
+  "nom": "La ronde du malepère",
+  "ville": "Mazerolles-du-Razès",
+  "date": "2027-05-16",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/la-ronde-du-malepere-5012",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1691-les-foulees-de-chab",
+  "nom": "Les foulées de chab",
+  "ville": "Chabournay",
+  "date": "2027-05-16",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/les-foulees-de-chab-9036",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1696-ronde-des-clochers-du-conflent",
+  "nom": "Ronde des Clochers du Conflent",
+  "ville": "Vernet Les Bains",
+  "date": "2027-05-16",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/ronde-des-clochers-du-conflent-15963",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1697-trail-de-la-madone",
+  "nom": "Trail de la Madone",
+  "ville": "Beaufort",
+  "date": "2027-05-16",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/le-trail-de-la-madone",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/le-trail-de-la-madone_cAjnv",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.latimes.com/archives/la-xpm-1994-10-23-ca-53631-story.html",
+    "When I'm hungry, I eat. When I'm thirsty, I drink. When I fe"
+   ],
+   [
+    "https://museedelaresistanceenligne.org/media10548-Stle-de-Lanzia-Cuisia-Jura",
+    "mémorial de Lanézia"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1698-trail-du-parc",
+  "nom": "Trail du Parc",
+  "ville": "Saint Loup Sur Aujon",
+  "date": "2027-05-16",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-du-parc-18437",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1816-trails-du-portail-de-roquandouire",
+  "nom": "Trails du Portail de Roquandouire",
+  "ville": "Saint-Gervais-sur-Mare",
+  "date": "2027-05-16",
+  "statut": "official",
+  "site": "https://trails-du-portail-de-roquandouire.finishers.com/fr",
+  "devine": [],
+  "lien": [
+   [
+    "https://cdupropre34.jimdofree.com/",
+    ""
+   ],
+   [
+    "https://ferrini.com/fr/",
+    ""
+   ],
+   [
+    "https://brajavesigne.fr/",
+    ""
+   ],
+   [
+    "https://www.facebook.com/p/Les-Trails-du-Portail-100077169609659/",
+    ""
+   ],
+   [
+    "https://sport.herault.fr/TPL_CODE/TPL_ANNUAIRELISTE/47-accueil.htm",
+    ""
+   ],
+   [
+    "https://www.planity.com/agnes-coiffure-visagiste-34120-pezenas",
+    ""
+   ],
+   [
+    "https://www.runaventure.fr/beziers/#mag",
+    ""
+   ],
+   [
+    "https://www.gr-infos.com/gr653.htm",
+    "GR653"
+   ],
+   [
+    "https://www.facebook.com/people/Les-Trails-du-Portail-de-Roquandouire/100077169609659/#",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1702-urban-trail-d-etoile",
+  "nom": "Urban Trail d'Etoile",
+  "ville": "Etoile Sur Rhone",
+  "date": "2027-05-16",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/urban-trail-detoile-16461",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt904-la-vronnaise",
+  "nom": "La Vronnaise",
+  "ville": "Vron",
+  "date": "2027-05-20",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-vronnaise-7946",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1713-agnac-trail",
+  "nom": "Agnac Trail",
+  "ville": "Agnac",
+  "date": "2027-05-22",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/agnac-trail-15799",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1718-trail-du-tortillon",
+  "nom": "Trail du tortillon",
+  "ville": "Bon-Encontre",
+  "date": "2027-05-22",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-du-tortillon-5137",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1750-calade-trail-by-ic3",
+  "nom": "Calade trail by Ic3",
+  "ville": "Villefranche Sur Saone",
+  "date": "2027-05-23",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/calade-trail-by-ic3-18429",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1756-gerbetrail",
+  "nom": "Gerbétrail",
+  "ville": "Gerbeviller",
+  "date": "2027-05-23",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/gerbetrail-16984",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1159-la-govenaise-nature",
+  "nom": "La Govenaise Nature",
+  "ville": "Goven",
+  "date": "2027-05-23",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1160-les-echappees-nature",
+  "nom": "Les Echappées Nature",
+  "ville": "La Chapelle-des-Fougeretz",
+  "date": "2027-05-23",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1747-rando-trail-soleil-d-ethiopie",
+  "nom": "Rando Trail Soleil d'Ethiopie",
+  "ville": "Nouzilly",
+  "date": "2027-05-23",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/rando-trail-soleil-dethiopie-15539",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1744-trail-de-l-hautil",
+  "nom": "Trail de l'hautil",
+  "ville": "Chanteloup-les-Vignes",
+  "date": "2027-05-23",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-lhautil-9394",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1755-trail-des-aspres",
+  "nom": "Trail des Aspres",
+  "ville": "Les Aspres",
+  "date": "2027-05-23",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-aspres-17197",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1244-v-and-b-run-basse-goulaine",
+  "nom": "V and B RUN Basse-Goulaine",
+  "ville": "Basse-Goulaine",
+  "date": "2027-05-23",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/v-and-b-run-basse-goulaine",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.marathons.com/fr/events/v-and-b-run-basse-goulaine_vpPLe",
+    "Voir sur Marathons.com"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/v-and-b-run-basse-goulaine_vpPLe",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.ouest-france.fr/presse-ocean/po-vous-repond/la-venise-de-louest-pourquoi-nantes-a-porte-ce-surnom-jusquau-milieu-du-xxe-siecle-43e25480-b9e3-11ed-b868-af5e53e878b5",
+    "Venise de l’Ouest"
+   ],
+   [
+    "https://rando.loire-atlantique.fr/trek/10148-Circuit-du-Canal-de-Goulaine",
+    "canal de Goulaine"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ],
+   [
+    "https://youtu.be/PrV_Qcm0OnE",
+    "json"
+   ]
+  ]
+ },
+ {
+  "id": "evt905-trail-d-oneux",
+  "nom": "Trail d'Oneux",
+  "ville": "Oneux",
+  "date": "2027-05-23",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/trail-16495",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1765-backyard-pompiers-du-caroux",
+  "nom": "Backyard Pompiers du Caroux",
+  "ville": "Mons",
+  "date": "2027-05-29",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/backyard-pompiers-du-caroux-18209",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1773-fort-du-dellec",
+  "nom": "Fort du dellec",
+  "ville": "Plouzané",
+  "date": "2027-05-29",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/fort-du-dellec-9872",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1775-scaptrailurbain",
+  "nom": "Scaptrailurbain",
+  "ville": "Montelimar",
+  "date": "2027-05-29",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/scaptrailurbain-15545",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1764-trail-de-l-essor",
+  "nom": "Trail de l'ESSOR",
+  "ville": "Monferran Saves",
+  "date": "2027-05-29",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-de-lessor-18461",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1161-trail-des-3-moutons",
+  "nom": "Trail des 3 Moutons",
+  "ville": "Saint-Jean-de-la-Motte",
+  "date": "2027-05-29",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1771-trail-du-massif",
+  "nom": "Trail du Massif",
+  "ville": "Pevy",
+  "date": "2027-05-29",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-du-massif-16476",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1774-trails-du-conflent",
+  "nom": "Trails du Conflent",
+  "ville": "Prades",
+  "date": "2027-05-29",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trails-du-conflent-15965",
+  "devine": [
+   {
+    "url": "https://trailsduconflent.fr/",
+    "titre": "Sur la ligne de départ - 30 & 31 mai 2026 - 1ère édition - Les Trails du Conflent à Prades (66500)",
+    "ville": true,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "a ligne de depart - 30 & 31 mai 2026 - 1e",
+     "igne de depart les 30 et 31 mai 2026 les "
+    ]
+   }
+  ],
+  "lien": null
+ },
+ {
+  "id": "evt907-l-hortillonne-trail-daniel-varlet",
+  "nom": "L'Hortillonne - Trail Daniel Varlet",
+  "ville": "Camon",
+  "date": "2027-05-29",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/lhortillonne-trail-daniel-varlet-1369",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1796-course-nature-les-foulees-montigneennes",
+  "nom": "Course nature les foulées montignéennes",
+  "ville": "Montigné-le-Brillant",
+  "date": "2027-05-30",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/course-nature-les-foulees-montigneennes-1246",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1823-k-trail",
+  "nom": "K'trail",
+  "ville": "Verzy",
+  "date": "2027-05-30",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/k-trail",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.flickr.com/photos/reims-tourisme/7976769695",
+    "Flickr"
+   ],
+   [
+    "https://www.mytrails.com/fr/events/k-trail_fGWM4",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1803-le-trail-cenillais",
+  "nom": "Le Trail Cenillais",
+  "ville": "Notre Dame De Cenilly",
+  "date": "2027-05-30",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/le-trail-cenillais-16520",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1777-trail-des-joyeux-joggers",
+  "nom": "Trail des joyeux joggers",
+  "ville": "Eulmont",
+  "date": "2027-05-30",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/trail-des-joyeux-joggers-12534",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1824-champos-festilac-trail",
+  "nom": "Champos Festilac Trail",
+  "ville": "Saint-Donat-sur-l'Herbasse",
+  "date": "2027-06-05",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/champos-festilac-trail",
+  "devine": [
+   {
+    "url": "http://champosfestilactrail.fr/",
+    "titre": "Champos Festilac Trail – 6 & 7 juin 2026",
+    "ville": false,
+    "mots": 2,
+    "surs": 2,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "mpos festilac trail  6 & 7 juin 2026 alle",
+     "rail prochaine edition : 67 juin 2026 sins",
+     " festilac trail les 6 et 7 juin 2026. lev",
+     "rbasse, drome 26: samedi 6 juin 2026 cour"
+    ]
+   }
+  ],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/champos-festilac-trail_cp9Nk",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.valence.fr/",
+    "Valence"
+   ],
+   [
+    "https://www.lacdechampos.com/fr/",
+    "Lac de Champos"
+   ],
+   [
+    "https://www.facteurcheval.com/",
+    "Palais Idéal"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1574-ravins-et-coteaux",
+  "nom": "Ravins et Coteaux",
+  "ville": "Saint-Grégoire",
+  "date": "2027-06-05",
+  "statut": "official",
+  "site": "https://fr.milesrepublic.com/event/ravins-et-coteaux-18619",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1249-trail-des-lavieres",
+  "nom": "Trail des Lavières",
+  "ville": "Savigny-le-Sec",
+  "date": "2027-06-06",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/les-lavieres",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/les-lavieres_9AeKT",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/p/La-Team-EFV-forte-contre-le-cancer-100076248424740/?locale=fr_FR",
+    "Team EFV forte contre le cancer"
+   ],
+   [
+    "https://www.citedelagastronomie-dijon.fr/",
+    "cité internationale de la gastronomie"
+   ],
+   [
+    "https://www.destinationdijon.com/patrimoine-culturel/halles-de-dijon/",
+    "Halles de Dijon"
+   ],
+   [
+    "https://www.winalist.fr/cities/dijon?srsltid=AfmBOoonwWqVJiKiTixwdjINZ0acoBppo6Zt1beoNjHPqd-A_Dgky4C8",
+    "domaines de la région"
+   ],
+   [
+    "https://reserves-naturelles.org/reserves/combe-lavaux-jean-roland/",
+    "réserve naturelle de la Combe Lavaux"
+   ],
+   [
+    "https://in.finishers-registrations.com/trail-des-lavieres-2026/module-page?hookName=registration.front.entry-list",
+    "ici"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ],
+   [
+    "https://youtu.be/j73BcQUn6UY",
+    "json"
+   ]
+  ]
+ },
+ {
+  "id": "evt1251-la-foulee-jean-henri-fabre",
+  "nom": "La Foulée Jean-Henri Fabre",
+  "ville": "Sérignan-du-Comtat",
+  "date": "2027-06-12",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/foulee-jean-henri-fabre",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/foulee-jean-henri-fabre_GwUUR",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.cnrtl.fr/definition/pitchounes",
+    "pitchounes"
+   ],
+   [
+    "https://provence-alpes-cotedazur.com/decouvrir/villes/vaucluse/serignan-du-comtat/",
+    "Sérignan-du-Comtat"
+   ],
+   [
+    "https://www.harmasjeanhenrifabre.fr/fr",
+    "Harmas"
+   ],
+   [
+    "https://www.harmasjeanhenrifabre.fr/fr/la-maison",
+    "musée"
+   ],
+   [
+    "https://www.harmasjeanhenrifabre.fr/fr/le-jardin",
+    "jardin botanique"
+   ],
+   [
+    "https://palais-des-papes.com",
+    "Palais des Papes"
+   ],
+   [
+    "https://www.provence7.com/portails/gastronomie/desserts/nougat-2/",
+    "nougat"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ],
+   [
+    "https://youtu.be/crgVqKAXXLo",
+    "json"
+   ]
+  ]
+ },
+ {
+  "id": "evt1834-course-de-boudreville-et-dancevoir",
+  "nom": "Course de Boudreville et Dancevoir",
+  "ville": "Boudreville",
+  "date": "2027-06-13",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/course-de-boudreville-et-dancevoir",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/course-de-boudreville-et-dancevoir_T43uz",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.forets-parcnational.fr/fr",
+    "Parc national des Forêts"
+   ],
+   [
+    "https://www.chateaudemontigny.com/",
+    "Château de Montigny-sur-Aube"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1162-trail-des-aqueducs",
+  "nom": "Trail des Aqueducs",
+  "ville": "Vénérand",
+  "date": "2027-06-13",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1256-7-vallees-race",
+  "nom": "7 Vallées Race",
+  "ville": "Hesdin",
+  "date": "2027-06-20",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/7-vallees-race",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/7-vallees-race_hML9p",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.onf.fr/vivre-la-foret/foret-domaniale-pres-de-chez-moi/%2B/1700::foret-domaniale-dhesdin.html",
+    "forêt d’Hesdin,"
+   ],
+   [
+    "https://www.pas-de-calais-tourisme.com/villes/hesdin/",
+    "Hesdin"
+   ],
+   [
+    "https://fr.wikiloc.com/itineraires-randonnee/sentier-du-fond-notre-dame-10640486",
+    "sentier du Fond Notre-Dame"
+   ],
+   [
+    "https://www.visorando.com/randonnee-le-sentier-du-mont-galant-au-depart-d-au/",
+    "sentier du Mont Galant"
+   ],
+   [
+    "https://abbaye-valloires.com/",
+    "Abbaye de Valloires"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1163-kinetik-ultra-marin",
+  "nom": "Kinetik Ultra Marin",
+  "ville": "Vannes",
+  "date": "2027-06-23",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1164-ultra-trail-cote-d-azur-mercantour",
+  "nom": "Ultra Trail Côte d'Azur Mercantour",
+  "ville": "Saint-Martin-Vésubie",
+  "date": "2027-07-02",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1165-trail-du-tertre-gris-ttg",
+  "nom": "Trail du Tertre Gris (TTG)",
+  "ville": "Pancé",
+  "date": "2027-07-03",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1843-trail-nolay-aventure",
+  "nom": "Trail Nolay Aventure",
+  "ville": "Nolay",
+  "date": "2027-07-03",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/trail-nolay-aventure",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-nolay-aventure_fN7qL",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1166-entre-plages-et-chemins-creux-de-pornichet",
+  "nom": "Entre plages et chemins creux de Pornichet",
+  "ville": "Pornichet",
+  "date": "2027-07-04",
+  "statut": "official",
+  "site": null,
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1306-la-verticale-du-valbuche",
+  "nom": "La Verticale du Valbuche",
+  "ville": "Montaimont",
+  "date": "2027-08-08",
+  "statut": "estimated",
+  "site": "https://fr.milesrepublic.com/event/la-verticale-du-valbuche-14033",
+  "devine": [],
+  "lien": null
+ },
+ {
+  "id": "evt1849-trail-des-aiguilles-d-arves",
+  "nom": "Trail des Aiguilles d'Arves",
+  "ville": "Albiez-Montrond",
+  "date": "2027-08-15",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/trail-des-aiguilles-d-arves",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-des-aiguilles-d-arves_7FWJh",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1854-trail-des-babets",
+  "nom": "Trail des Babets",
+  "ville": "Vanosc",
+  "date": "2027-09-11",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/trail-des-babets",
+  "devine": [
+   {
+    "url": "https://traildesbabets.com/",
+    "titre": "Trail des Babets 2027 – Trail en Ardèche, près d'Annonay",
+    "ville": true,
+    "mots": 1,
+    "surs": 1,
+    "trail": true,
+    "dep": false,
+    "dates": [
+     "il des babets revient le 11 septembre 2027 a va",
+     "ez-vous a vanosc. samedi 11 septembre 2027. res",
+     "edition a lieu le samedi 11 septembre 2027 a va"
+    ]
+   }
+  ],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-des-babets_4JcLu",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.ardeche-guide.com/inspirer/ambiances/ardeche-verte/",
+    "Ardèche du nord"
+   ],
+   [
+    "https://www.ardechegrandair.com/activites/randonner-se-balader/week-end-randonnee/week-end-randonnee-vallee-vocance/",
+    "vallée de la Vocance"
+   ],
+   [
+    "https://www.lamastreassociationrad.fr/patois-ardechois-ce-quil-en-reste/",
+    "patois local"
+   ],
+   [
+    "https://drf.4h-conseil.fr/pages/D1B0001.html",
+    "babet"
+   ],
+   [
+    "https://www.safari-peaugres.com",
+    "Safari de Peaugres"
+   ],
+   [
+    "https://lesnuits.safari-peaugres.com",
+    "nuit insolite"
+   ],
+   [
+    "https://www.ardeche-guide.com/decouvrir/top-10-des-experiences-incontournables/montgolfiere/",
+    "cité des montgolfières"
+   ],
+   [
+    "https://www.ardeche-guide.com",
+    "Ardèche"
+   ],
+   [
+    "https://www.ardeche-guide.com/preparer/restaurant/restaurants-goutez-ardeche/",
+    "spécialités culinaires"
+   ],
+   [
+    "https://sourcesvolcans.com/caillette-ardechoise",
+    "Caillettes"
+   ],
+   [
+    "https://www.aubenas-vals.com/a-voir-a-faire/saveurs-et-produits-locaux/recettes-ardechoises/la-crique-ardechoise/",
+    "crique ardéchoise"
+   ]
+  ]
+ },
+ {
+  "id": "evt1309-kilometre-vertical-du-blayeul",
+  "nom": "Kilomètre Vertical du Blayeul",
+  "ville": "Verdaches",
+  "date": "2027-10-09",
+  "statut": "estimated",
+  "site": "https://finishers.com/course/kilometre-vertical-du-blayeul-2",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/kilometre-vertical-du-blayeul_BDqyD",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.sisteron.com",
+    "Sisteron"
+   ],
+   [
+    "https://www.distilleries-provence.com/fr/15-genepi",
+    "Génépi de Provence"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1273-trail-pouillenay-en-rose",
+  "nom": "Trail Pouillenay en Rose",
+  "ville": "Pouillenay",
+  "date": "2027-10-11",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/trail-pouillenay-en-rose",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-pouillenay-en-rose_EJgpD",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "evt1274-trail-de-la-louve",
+  "nom": "Trail de la Louve",
+  "ville": "Couchey",
+  "date": "2027-10-24",
+  "statut": "official",
+  "site": "https://www.finishers.com/course/trail-de-la-louve",
+  "devine": [],
+  "lien": [
+   [
+    "https://www.mytrails.com/fr/events/trail-de-la-louve_rGLAP",
+    "Voir sur MyTrails.com"
+   ],
+   [
+    "https://www.dijon.fr/",
+    "Dijon"
+   ],
+   [
+    "https://ville-gevrey-chambertin.fr/",
+    "Gevrey-Chambertin"
+   ],
+   [
+    "https://www.hautescotes.com/en",
+    "Hautes-Côtes"
+   ],
+   [
+    "https://www.vins-bourgogne.fr/vins-et-terroirs/notre-vignoble/cote-de-nuits-et-hautes-cotes-de-nuits/cote-de-nuits-et-hautes-cotes-de-nuits-de-pourpre-et-d-or,2387,9307.html?#:~:text=La%20C%C3%B4te%20de%20Nuits%20et,fois%2C%20de%20l",
+    "vignes de la Côte de Nuits"
+   ],
+   [
+    "https://www.facebook.com/Finisherscom/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/finishers_off",
+    ""
+   ]
+  ]
+ }
+]
