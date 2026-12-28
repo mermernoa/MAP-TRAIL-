@@ -1,11 +1,11 @@
 # Rapport d’import de la base des courses
 
-Import du 28/12/2026 18:48:07 depuis export CSV de la feuille.
+Import du 28/12/2026 18:52:29 depuis export CSV de la feuille.
 
 - 4766 lignes lues, 4580 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 5 « Annulée ».
 - 1797 événements et 4580 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 467 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 356 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 470 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 359 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
@@ -72,7 +72,7 @@ Aucune.
 - **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte-Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 
-## Dates à confirmer déplacées (356)
+## Dates à confirmer déplacées (359)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -428,6 +428,9 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT1023** Trail Blanc de la Rosière | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT1024** Fresn'Urban Trail | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT1025** Winter Trail d'Alix | mardi 9 février 2027 | dimanche 7 février 2027 |
+| **EVT1200** La Henvicoise | dimanche 21 mars 2027 | samedi 20 mars 2027 |
+| **EVT1271** Trail du Val Suzon | dimanche 26 septembre 2027 | samedi 25 septembre 2027 |
+| **EVT1273** Trail Pouillenay en Rose | dimanche 10 octobre 2027 | samedi 9 octobre 2027 |
 | **EVT1303** Kilomètre Vertical de Saint-Martin-Vésubie | lundi 5 avril 2027 | dimanche 4 avril 2027 |
 | **EVT1305** Kilomètre Vertical du Criou | lundi 16 août 2027 | dimanche 15 août 2027 |
 | **EVT1306** La Verticale du Valbuche | lundi 9 août 2027 | dimanche 8 août 2027 |
