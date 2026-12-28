@@ -1,11 +1,11 @@
 # Rapport d’import de la base des courses
 
-Import du 28/12/2026 21:38:11 depuis export CSV de la feuille.
+Import du 28/12/2026 21:47:08 depuis export CSV de la feuille.
 
-- 4766 lignes lues, 4567 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 18 « Annulée ».
-- 1793 événements et 4567 parcours sur le site.
+- 4766 lignes lues, 4562 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 23 « Annulée ».
+- 1791 événements et 4562 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 406 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 301 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 404 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 299 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
@@ -71,7 +71,7 @@ Aucune.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte-Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 - **EVT1492** Trail du Veydrac : Doublon probable de EVT1016 (Villeveyrac, 2027-04-17 ; ici Villeveyrac, 2027-04-17) : garder une seule des deux.
 
-## Dates à confirmer déplacées (301)
+## Dates à confirmer déplacées (299)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -172,7 +172,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT574** La galoupadenn des timouns | lundi 4 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT575** Cross des loups | lundi 4 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT576** Corrida de maillezais | lundi 4 janvier 2027 | dimanche 3 janvier 2027 |
-| **EVT583** Trail de la montagne ardéchoise | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT585** Souvenir jean-claude moutet - urban trail | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT586** Otantik trail | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT601** Le 13 de blaincourt | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
@@ -361,7 +360,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT1005** Ronde de la tam | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT1007** Course Nature des Vignobles du Cap | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT1008** La Foulée Montilienne | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
-| **EVT1009** Trail des Zèbres | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT1012** Forest Trail 31 | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT1013** Trail des meuniers | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT1014** Les Foulées Bessoises | lundi 1er février 2027 | dimanche 31 janvier 2027 |
