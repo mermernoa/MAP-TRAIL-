@@ -457,6 +457,10 @@ for (let y = 2026, m = 10; `${y}-${String(m).padStart(2, '0')}` < today.slice(0,
   const from = `trails/${monthPage(`${y}-${String(m).padStart(2, '0')}`).slug}`;
   if (!published.has(from)) redirects.push([from, 'calendrier']);
 }
+// Fiches fusionnées : l'ancienne adresse renvoie vers la bonne.
+for (const [from, to] of [['course/evt1032-black-mountain-trail', 'course/evt1037-black-mountain-trail']]) {
+  if (!published.has(from) && published.has(to)) redirects.push([from, to]);
+}
 for (const [from, to] of redirects) {
   const url = `${SITE_URL}/${to}`;
   writeFileSync(
