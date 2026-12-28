@@ -7,6 +7,7 @@ import { CourseBadges, WorldSeriesBadge } from './Badges';
 import { useToday } from '../store/useToday';
 import { BandSwatch, fmtDplus, fmtKm, fmtPrice, PopularityLabel, TechnicityMeter } from './bits';
 import { CloseIcon } from './Icons';
+import { RaceLogo } from './RaceLogo';
 import { SeasonToggle } from './SeasonToggle';
 
 interface Props {
@@ -32,7 +33,8 @@ export function RacePreview({ event, matchingIds, onClose }: Props) {
   return (
     <article className="preview" aria-labelledby={`preview-${event.id}`}>
       <header className="preview-head">
-        <div>
+        <RaceLogo event={event} size="md" />
+        <div className="preview-head-text">
           <p className="preview-place">
             <span aria-hidden="true">{countryFlag(event.country)}</span> {event.city}, {event.department ?? countryName(event.country)}
           </p>

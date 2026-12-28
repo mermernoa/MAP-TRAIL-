@@ -189,4 +189,14 @@ describe('noms des événements', () => {
     expect(tidyDepartment('Isère (38)')).toBe('Isère (38)');
     expect(tidyDepartment('')).toBeUndefined();
   });
+
+  it('garde le logo en https et ignore les autres liens', () => {
+    const logoOf = (url: string) =>
+      convertSheet([SHEET_HEADERS, row({ ...base, 'ID course': 'EVT012-A', 'Distance (km)': '20', 'Logo (lien)': url })]).events[0].logo;
+    expect(logoOf('https://example.org/logo.svg')).toBe('https://example.org/logo.svg');
+    expect(logoOf('https://example.org/logo.png?w=200')).toBe('https://example.org/logo.png?w=200');
+    expect(logoOf('http://example.org/logo.png')).toBeUndefined();
+    expect(logoOf('https://example.org/page')).toBeUndefined();
+    expect(logoOf('')).toBeUndefined();
+  });
 });

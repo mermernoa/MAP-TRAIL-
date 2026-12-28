@@ -126,6 +126,8 @@ export interface RaceEvent {
   /** Photo de l'événement (sinon le relief 3D sert d'image de fond). */
   image?: string;
   imageCredit?: string;
+  /** Logo de la course ou de son organisateur (image en https). */
+  logo?: string;
   /** Origine des données (Miles Republic, Finishers, site officiel…). */
   source?: string;
   /** Dernière mise à jour dans la base (YYYY-MM-DD). */

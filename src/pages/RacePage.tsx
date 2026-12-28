@@ -9,6 +9,7 @@ import { GpxPanel } from '../components/GpxPanel';
 import { ExternalIcon, MountainIcon } from '../components/Icons';
 import { KeyDates } from '../components/KeyDates';
 import { PhotoCredit } from '../components/PhotoCredit';
+import { RaceLogo } from '../components/RaceLogo';
 import { SeasonToggle } from '../components/SeasonToggle';
 import { TerrainHero } from '../components/TerrainHero';
 import { derivedLinks } from '../data';
@@ -135,6 +136,7 @@ function RaceDetail({ event }: { event: RaceEvent }) {
               <span>{event.region}</span>
             )}
           </nav>
+          <RaceLogo event={event} size="lg" />
           <h1 className="race-title">{event.name}</h1>
           <p className="race-hero-place">
             <span aria-hidden="true">{countryFlag(event.country)}</span> {event.city}

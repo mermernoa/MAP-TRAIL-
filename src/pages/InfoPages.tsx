@@ -199,12 +199,13 @@ export function LegalPage() {
           Le nom Take Ton Trail, ses logos, ses illustrations et ses textes appartiennent à l’éditeur ; toute reproduction
           demande son accord. ITRA, UTMB, UTMB Index et UTMB World Series sont des marques de leurs propriétaires
           respectifs : leurs logos sont affichés uniquement pour indiquer qu’une course est classée, sans lien ni partenariat
-          avec ces organisations. Les noms des courses appartiennent à leurs organisations.
+          avec ces organisations. Les noms et les logos des courses appartiennent à leurs organisations :
+          ils servent seulement à les reconnaître, sans lien ni partenariat.
         </p>
         <p>
           Les photos de courses restent la propriété de leurs auteurs ; chacune est créditée avec un lien vers son origine.
           Les photos de paysage des massifs et des régions (page Trails) sont fournies par Take Ton Trail, comme
-          l’illustration des cookies du bandeau. Pour faire retirer une photo ou corriger un crédit,
+          l’illustration des cookies du bandeau. Pour faire retirer une photo ou un logo, ou pour corriger un crédit,
           utilise le formulaire <Link to="/signaler?sujet=photo">Signaler une erreur</Link>.
         </p>
         <p>

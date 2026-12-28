@@ -69,6 +69,7 @@ export const SHEET_HEADERS = [
   'Photo (lien)',
   'Aperçu photo',
   'Crédit photo',
+  'Logo (lien)',
 ];
 
 /** Statuts publiés sur le site (les autres restent en préparation dans la feuille). */
@@ -236,6 +237,11 @@ function isImageUrl(value: string): boolean {
     /\/(image|images|img|photos?|assets)\//.test(path) ||
     /cloudinary|blob\.vercel-storage/.test(value)
   );
+}
+
+/** Logo : image servie en https (une image en http serait bloquée par le navigateur), SVG accepté. */
+function isLogoUrl(value: string): boolean {
+  return /^https:/i.test(value) && (isImageUrl(value) || /\.svg$/i.test(value.split('?')[0]));
 }
 
 function mostCommon(values: string[]): string {
@@ -442,6 +448,8 @@ export function convertSheet(input: string[][], publishedStatuses: string[] = PU
     const website = pick('Site officiel');
     const photo = pick('Photo (lien)');
     const credit = pick('Crédit photo');
+    const logo = pick('Logo (lien)');
+    if (logo && !isLogoUrl(logo)) warn(code, 'Logo : il faut le lien direct d’une image, en https (logo ignoré).');
     if (photo && !isImageUrl(photo)) {
       warn(
         code,
@@ -487,6 +495,7 @@ export function convertSheet(input: string[][], publishedStatuses: string[] = PU
       },
       image: isImageUrl(photo) ? photo : undefined,
       imageCredit: isImageUrl(photo) && credit ? credit : undefined,
+      logo: isLogoUrl(logo) ? logo : undefined,
       source: sourceLabel(pick('Ajouté par')),
       updatedAt: updated[updated.length - 1],
       courses,

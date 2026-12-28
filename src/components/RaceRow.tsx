@@ -3,6 +3,7 @@ import type { Course, RaceEvent } from '../data/types';
 import { formatRange, MONTH_SHORT, parseYMD } from '../lib/dates';
 import { countryFlag, distanceBand } from '../lib/metrics';
 import { EventBadge } from './Badges';
+import { RaceLogo } from './RaceLogo';
 import { fmtKm, fmtM, fmtPrice, PopularityLabel } from './bits';
 
 interface Props {
@@ -28,7 +29,10 @@ export function RaceRow({ event, courses = event.courses, showPrice = false, not
           <span className="race-item-month">{MONTH_SHORT[m - 1]}</span>
         </span>
         <span className="race-item-body">
-          <span className="race-item-name">{event.name}</span>
+          <span className="race-item-name">
+            <RaceLogo event={event} size="sm" />
+            {event.name}
+          </span>
           <span className="race-item-place">
             <span aria-hidden="true">{countryFlag(event.country)}</span> {event.city}, {event.department ?? event.region}
             {note && ` · ${note}`}
