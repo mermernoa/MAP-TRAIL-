@@ -1,11 +1,11 @@
 # Rapport d’import de la base des courses
 
-Import du 28/12/2026 18:30:22 depuis export CSV de la feuille.
+Import du 28/12/2026 18:43:07 depuis export CSV de la feuille.
 
 - 4766 lignes lues, 4580 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 5 « Annulée ».
 - 1797 événements et 4580 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 480 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 367 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 470 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 358 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
@@ -70,9 +70,9 @@ Aucune.
 - **EVT1344** LB Trail Urbain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT1832** Tiger Balm Ultra 01 : Dates étalées sur 29 jours (du 11/06/2027 au 10/07/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
-- **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
+- **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte-Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 
-## Dates à confirmer déplacées (367)
+## Dates à confirmer déplacées (358)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -175,7 +175,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT576** Corrida de maillezais | lundi 4 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT577** Trail de los astiaus | lundi 4 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT579** Doggy trail | lundi 4 janvier 2027 | dimanche 3 janvier 2027 |
-| **EVT581** La détox du causse | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT583** Trail de la montagne ardéchoise | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT584** Dévol'ice trail | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT585** Souvenir jean-claude moutet - urban trail | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
@@ -199,7 +198,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT623** El volo sprint & chocolat | mardi 12 janvier 2027 | dimanche 10 janvier 2027 |
 | **EVT631** Trail hivernal de Saint-Étienne-de-Maurs | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT632** La montagneuse | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
-| **EVT633** Trail des Gets | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT637** Trail de la bixintxo | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT638** Trail de pecharmant | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT640** Le dernier homme debout Vendée | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
@@ -241,7 +239,7 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT693** Le dernier homme debout Morvan | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT694** Trail Tous Pour Alex | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT695** Foulée de La Cote Ouest | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
-| **EVT696** Tbz trail de baziege survivor | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
+| **EVT696** TBZ Trail de Baziège Survivor | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT697** Trail solidaire urbain des manuscrits | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT698** L'hivernale de la grande champagne | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT699** Trail Blanc du Corbier | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
@@ -254,7 +252,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT709** Trail du Château de Pierrefonds | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT711** Trail hivernal du Levezou | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT712** Lekorneko bidaia | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
-| **EVT714** Trail des pirates | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT715** Urban trail lillebonne | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT718** La martiniquaise | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT719** Le nordic trail | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
@@ -266,14 +263,11 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT726** Trail de l'aqueduc | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT728** Le birounadi des roumilles | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT729** Trail blanc givre | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
-| **EVT730** Couse Nature La Plaine Mer | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
-| **EVT731** Trail de l'ankou | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
+| **EVT730** Course Nature La Plaine Mer | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT732** Traversée des pignes | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT733** Ekotrail des green | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
-| **EVT734** Trail transvolcano et trail du tangue | mardi 26 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT742** Nocturne de Ribes | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT743** Virées du golf | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
-| **EVT744** Trail Blanc Joux-Plane | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT747** Maxicross | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT748** Trail Blanc du Grandvaux | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT749** Raidlight winter trail | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
@@ -281,11 +275,9 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT752** Trail du boivre entre terre et mer | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT753** Challenge Jean Roure | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT754** La city urban trail | lundi 1er février 2027 | dimanche 31 janvier 2027 |
-| **EVT756** Le trail fort et vert | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT757** La mythik | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT759** Trail Blanc "Dragonale Givrée" | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT760** Trail de grand Cognac | lundi 1er février 2027 | dimanche 31 janvier 2027 |
-| **EVT762** Trail du douvez guipavas | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT763** Trail des mouflons | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT764** Trail de l'or vert | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT765** Crapahute des bas champs | lundi 1er février 2027 | dimanche 31 janvier 2027 |
@@ -421,7 +413,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT991** Montée de Chambles | mardi 29 décembre 2026 | dimanche 27 décembre 2026 |
 | **EVT992** Course de l'épiphanie | dimanche 3 janvier 2027 | samedi 2 janvier 2027 |
 | **EVT993** L'Hivernale des Lacs | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
-| **EVT994** La Fuvelaine | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT995** Trail de l'Agenais | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT999** L'Ayguadoise | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT1000** Trail Nocturne la Frontale | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
