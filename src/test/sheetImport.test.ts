@@ -200,3 +200,16 @@ describe('noms des événements', () => {
     expect(logoOf('')).toBeUndefined();
   });
 });
+
+describe('massif manquant', () => {
+  it('prend le massif du département quand la case est vide ou inconnue, et le signale', () => {
+    const line = { ...base, 'ID course': 'EVT900-A', 'Nom du parcours': 'Trail 10 km', 'Distance (km)': '10' };
+    const convert = (v: Record<string, string>) => convertSheet([SHEET_HEADERS as unknown as string[], row({ ...line, ...v })]);
+    const empty = convert({ Massif: '', Région: 'Normandie', Département: 'Calvados (14)' });
+    expect(empty.events[0].massif).toBe('Normandie');
+    expect(empty.issues.some((i) => /Massif vide/.test(i.message))).toBe(true);
+    expect(convert({ Massif: 'Jurra' }).events[0].massif).toBe('Jura');
+    expect(convert({ Massif: '', Région: 'Hauts-de-France', Département: 'Somme (80)' }).events[0].massif).toBe('Plaine / campagne');
+    expect(convert({}).events[0].massif).toBe('Jura');
+  });
+});

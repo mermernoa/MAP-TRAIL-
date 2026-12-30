@@ -10,6 +10,7 @@ import type { Course, FullState, Popularity, RaceEvent, Technicity, UtmbCategory
 import { addDays, daysBetween, parseYMD, toISODate, weekday } from './dates';
 import { departementOf } from './departements';
 import { normalize } from './filters';
+import { massifByName, massifOfDepartement } from './massifs';
 import { haversineKm } from './metrics';
 
 /** En-têtes de l'onglet Courses, dans l'ordre de la feuille (ligne 2). */
@@ -465,13 +466,22 @@ export function convertSheet(input: string[][], publishedStatuses: string[] = PU
     const lastClose = sortedCloses[sortedCloses.length - 1];
     const updated = rows.map((r) => parseDate(get(r, 'Dernière MAJ'))).filter(Boolean).sort() as string[];
 
+    const department = tidyDepartment(pick('Département'));
+    // Une case « Massif » vide ou inconnue ne doit pas bloquer la mise à jour du site.
+    let massif = pick('Massif');
+    if (!massifByName(massif)) {
+      const found = massifOfDepartement(departementOf({ department })?.code ?? /\((97\d|98\d)\)/.exec(department ?? '')?.[1]);
+      warn(code, `Massif ${massif ? `« ${massif} » inconnu` : 'vide'} : « ${found} » utilisé d’après le département, à compléter dans la feuille.`);
+      massif = found;
+    }
+
     events.push({
       id: `${code.toLowerCase()}-${slugify(name)}`,
       name,
       country,
       region: pick('Région') || pick('Département') || 'France',
-      department: tidyDepartment(pick('Département')),
-      massif: pick('Massif') || undefined,
+      department,
+      massif,
       city: courses[0].startPlace ?? pick('Ville de départ'),
       lat: eventLat,
       lng: eventLng,

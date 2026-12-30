@@ -167,3 +167,26 @@ export function massifEvents(massif: Massif, events: RaceEvent[], today: string)
     .filter((e) => !e.custom && e.massif === massif.name && e.dateEnd >= today)
     .sort((a, b) => a.dateStart.localeCompare(b.dateStart) || b.popularity - a.popularity);
 }
+
+/** Massif le plus courant par département, quand la case « Massif » de la feuille est vide. */
+const MASSIF_BY_DEPARTEMENT: Record<string, string> = Object.fromEntries(
+  Object.entries({
+    'Jura': '01 25 39',
+    'Massif central': '03 07 12 15 19 23 42 43 46 48 63 69 87',
+    'Alpes du Sud': '04 05 06',
+    'Pyrénées': '09 11 31 64 65 66',
+    'Provence': '13 26 30 34 83 84',
+    'Normandie': '14 27 50 61 76',
+    'Bretagne': '22 29 35 56',
+    'Corse': '2A 2B',
+    'Alpes du Nord': '38 73 74',
+    'Vosges': '54 57 67 68 70 88 90',
+    'Morvan': '21 58 71 89',
+    'Île-de-France': '75 77 78 91 92 93 94 95',
+    'Outre-mer': '971 972 973 974 976',
+  }).flatMap(([massif, codes]) => codes.split(' ').map((code) => [code, massif])),
+);
+
+/** Massif de secours d'une course d'après le code de son département (« 14 » → Normandie). */
+export const massifOfDepartement = (code: string | undefined): string =>
+  (code && MASSIF_BY_DEPARTEMENT[code.toUpperCase()]) || 'Plaine / campagne';
