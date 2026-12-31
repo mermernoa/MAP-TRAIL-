@@ -1,11 +1,11 @@
 # Rapport d’import de la base des courses
 
-Import du 30/12/2026 14:38:29 depuis export CSV de la feuille.
+Import du 31/12/2026 14:01:20 depuis export CSV de la feuille.
 
-- 4768 lignes lues, 4533 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 54 « Annulée ».
-- 1773 événements et 4533 parcours sur le site.
+- 4768 lignes lues, 4530 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 57 « Annulée ».
+- 1772 événements et 4530 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 324 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 227 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 309 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 213 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
@@ -68,7 +68,7 @@ Aucune.
 - **EVT896** Trail des Poères : Doublon probable de EVT1373 (Marcelcave, 2027-04-04 ; ici Marcelcave, 2027-04-04) : garder une seule des deux.
 - **EVT1492** Trail du Veydrac : Doublon probable de EVT1016 (Villeveyrac, 2027-04-17 ; ici Villeveyrac, 2027-04-17) : garder une seule des deux.
 
-## Dates à confirmer déplacées (227)
+## Dates à confirmer déplacées (213)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -165,20 +165,15 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT565** City trail impérial | lundi 28 décembre 2026 | dimanche 27 décembre 2026 |
 | **EVT566** Trail des grands fonds - mémorial Jean Bart | mardi 29 décembre 2026 | dimanche 27 décembre 2026 |
 | **EVT572** La Moursoise | dimanche 3 janvier 2027 | samedi 2 janvier 2027 |
-| **EVT575** Cross des loups | lundi 4 janvier 2027 | dimanche 3 janvier 2027 |
+| **EVT575** Cross des loups | dimanche 3 janvier 2027 | samedi 2 janvier 2027 |
 | **EVT586** Otantik trail | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT623** El volo sprint & chocolat | mardi 12 janvier 2027 | dimanche 10 janvier 2027 |
-| **EVT631** Trail hivernal de Saint-Étienne-de-Maurs | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT632** La montagneuse | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
-| **EVT637** Trail de la bixintxo | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT653** Rimbaud city trail | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT655** Lum'Yerres | lundi 18 janvier 2027 | dimanche 17 janvier 2027 |
-| **EVT667** Terra ventoux ocres et limons de Mormoiron | lundi 18 janvier 2027 | dimanche 17 janvier 2027 |
 | **EVT674** Trail Nocturne de Gelos | lundi 18 janvier 2027 | dimanche 17 janvier 2027 |
-| **EVT676** Trail des étangs | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT678** Sur les traces du GR9 | mardi 19 janvier 2027 | dimanche 17 janvier 2027 |
 | **EVT696** TBZ Trail de Baziège Survivor | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
-| **EVT711** Trail hivernal du Levezou | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT712** Lekorneko bidaia | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT720** Etampes trolls | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT723** Trail blanc des 14 chapeaux | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
@@ -196,27 +191,20 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT776** Restonica trail blanc | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT777** Trail des cretes | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT778** Course de la Chandeleur | lundi 1er février 2027 | dimanche 31 janvier 2027 |
-| **EVT787** La montée de la Gavaresse | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT789** A girandulata di u Gozzi | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT792** 8 Km Pierre Petit | mardi 2 février 2027 | dimanche 31 janvier 2027 |
-| **EVT793** Trail de fontaine de Vaucluse | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT795** Trail des givrés | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT796** L'hivernal trail du crozet | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT824** Trail Glazig | dimanche 7 février 2027 | samedi 6 février 2027 |
-| **EVT825** Trail des lucioles | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT826** La bagesschnell | dimanche 7 février 2027 | samedi 6 février 2027 |
-| **EVT828** La trifouillette blanche | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT830** Trail de nuit | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT833** Urban trail du centenaire du 1er Rec | lundi 8 février 2027 | dimanche 7 février 2027 |
 | **EVT834** La lrun | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT840** La mazerollaise | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT844** Trail du bois de Trémelin | lundi 8 février 2027 | dimanche 7 février 2027 |
 | **EVT845** Trail du phare | dimanche 7 février 2027 | samedi 6 février 2027 |
-| **EVT846** Trail de la forêt royale | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT849** Trail des comtes de Créhange | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT852** Trail di Sampieru | mardi 9 février 2027 | dimanche 7 février 2027 |
-| **EVT853** Trail d'Èze | mardi 9 février 2027 | dimanche 7 février 2027 |
-| **EVT858** La gassinoise | mardi 9 février 2027 | dimanche 7 février 2027 |
 | **EVT883** Trail le Hibou | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT886** Trail de Saint-Fuscien (AMP) | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT891** Trail des Anguillères | dimanche 28 mars 2027 | samedi 27 mars 2027 |
@@ -281,13 +269,11 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT991** Montée de Chambles | mardi 29 décembre 2026 | dimanche 27 décembre 2026 |
 | **EVT993** L'Hivernale des Lacs | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT995** Trail de l'Agenais | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
-| **EVT999** L'Ayguadoise | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT1000** Trail Nocturne la Frontale | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT1006** Trail du Château de Beaumesnil | dimanche 20 juin 2027 | samedi 19 juin 2027 |
 | **EVT1007** Course Nature des Vignobles du Cap | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT1008** La Foulée Montilienne | lundi 25 janvier 2027 | dimanche 24 janvier 2027 |
 | **EVT1012** Forest Trail 31 | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
-| **EVT1013** Trail des meuniers | dimanche 31 janvier 2027 | samedi 30 janvier 2027 |
 | **EVT1014** Les Foulées Bessoises | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT1015** Trail de l'abbaye | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT1017** La Foulée du Foussa | mardi 2 février 2027 | dimanche 31 janvier 2027 |
