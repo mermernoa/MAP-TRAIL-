@@ -1,11 +1,11 @@
 # Rapport d’import de la base des courses
 
-Import du 31/12/2026 14:01:20 depuis export CSV de la feuille.
+Import du 01/01/2027 14:36:17 depuis export CSV de la feuille.
 
 - 4768 lignes lues, 4530 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 57 « Annulée ».
 - 1772 événements et 4530 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 309 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 213 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 301 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 207 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
@@ -68,7 +68,7 @@ Aucune.
 - **EVT896** Trail des Poères : Doublon probable de EVT1373 (Marcelcave, 2027-04-04 ; ici Marcelcave, 2027-04-04) : garder une seule des deux.
 - **EVT1492** Trail du Veydrac : Doublon probable de EVT1016 (Villeveyrac, 2027-04-17 ; ici Villeveyrac, 2027-04-17) : garder une seule des deux.
 
-## Dates à confirmer déplacées (213)
+## Dates à confirmer déplacées (207)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -189,18 +189,14 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT768** Trail de la pierre du loup | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT770** La Boucle des Joggeurs | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT776** Restonica trail blanc | lundi 1er février 2027 | dimanche 31 janvier 2027 |
-| **EVT777** Trail des cretes | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
 | **EVT778** Course de la Chandeleur | lundi 1er février 2027 | dimanche 31 janvier 2027 |
 | **EVT789** A girandulata di u Gozzi | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT792** 8 Km Pierre Petit | mardi 2 février 2027 | dimanche 31 janvier 2027 |
 | **EVT795** Trail des givrés | mardi 2 février 2027 | dimanche 31 janvier 2027 |
-| **EVT796** L'hivernal trail du crozet | dimanche 7 février 2027 | samedi 6 février 2027 |
-| **EVT824** Trail Glazig | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT826** La bagesschnell | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT830** Trail de nuit | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT833** Urban trail du centenaire du 1er Rec | lundi 8 février 2027 | dimanche 7 février 2027 |
 | **EVT834** La lrun | dimanche 7 février 2027 | samedi 6 février 2027 |
-| **EVT840** La mazerollaise | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT844** Trail du bois de Trémelin | lundi 8 février 2027 | dimanche 7 février 2027 |
 | **EVT845** Trail du phare | dimanche 7 février 2027 | samedi 6 février 2027 |
 | **EVT849** Trail des comtes de Créhange | dimanche 7 février 2027 | samedi 6 février 2027 |
@@ -267,7 +263,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT989** Sep'arty | lundi 14 décembre 2026 | dimanche 13 décembre 2026 |
 | **EVT990** Noz-Trail du St-Emilion | lundi 28 décembre 2026 | dimanche 27 décembre 2026 |
 | **EVT991** Montée de Chambles | mardi 29 décembre 2026 | dimanche 27 décembre 2026 |
-| **EVT993** L'Hivernale des Lacs | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT995** Trail de l'Agenais | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT1000** Trail Nocturne la Frontale | dimanche 10 janvier 2027 | samedi 9 janvier 2027 |
 | **EVT1006** Trail du Château de Beaumesnil | dimanche 20 juin 2027 | samedi 19 juin 2027 |
@@ -281,7 +276,6 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT1200** La Henvicoise | dimanche 21 mars 2027 | samedi 20 mars 2027 |
 | **EVT1271** Trail du Val Suzon | dimanche 26 septembre 2027 | samedi 25 septembre 2027 |
 | **EVT1273** Trail Pouillenay en Rose | dimanche 10 octobre 2027 | samedi 9 octobre 2027 |
-| **EVT1303** Kilomètre Vertical de Saint-Martin-Vésubie | lundi 5 avril 2027 | dimanche 4 avril 2027 |
 | **EVT1305** Kilomètre Vertical du Criou | lundi 16 août 2027 | dimanche 15 août 2027 |
 | **EVT1306** La Verticale du Valbuche | dimanche 8 août 2027 | samedi 7 août 2027 |
 | **EVT1308** Verticale du Grand Serre | lundi 27 septembre 2027 | dimanche 26 septembre 2027 |
