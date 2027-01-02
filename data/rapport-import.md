@@ -1,6 +1,6 @@
 # Rapport d’import de la base des courses
 
-Import du 02/01/2027 15:20:07 depuis export CSV de la feuille.
+Import du 02/01/2027 15:26:33 depuis export CSV de la feuille.
 
 - 4792 lignes lues, 4542 publiées (statuts Validé, Prêt, En ligne), non publiées : 193 « À vérifier », 57 « Annulée ».
 - 1775 événements et 4542 parcours sur le site.
