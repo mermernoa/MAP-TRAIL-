@@ -1,9 +1,9 @@
 # Rapport d’import de la base des courses
 
-Import du 02/01/2027 13:09:08 depuis export CSV de la feuille.
+Import du 02/01/2027 14:18:04 depuis export CSV de la feuille.
 
-- 4780 lignes lues, 4530 publiées (statuts Validé, Prêt, En ligne), non publiées : 193 « À vérifier », 57 « Annulée ».
-- 1772 événements et 4530 parcours sur le site.
+- 4786 lignes lues, 4536 publiées (statuts Validé, Prêt, En ligne), non publiées : 193 « À vérifier », 57 « Annulée ».
+- 1774 événements et 4536 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
 - 298 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 205 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
