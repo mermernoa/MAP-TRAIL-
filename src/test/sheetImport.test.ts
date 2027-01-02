@@ -195,6 +195,7 @@ describe('noms des événements', () => {
       convertSheet([SHEET_HEADERS, row({ ...base, 'ID course': 'EVT012-A', 'Distance (km)': '20', 'Logo (lien)': url })]).events[0].logo;
     expect(logoOf('https://example.org/logo.svg')).toBe('https://example.org/logo.svg');
     expect(logoOf('https://example.org/logo.png?w=200')).toBe('https://example.org/logo.png?w=200');
+    expect(logoOf('https://example.org/logo.png?w=200#fond-sombre')).toBe('https://example.org/logo.png?w=200#fond-sombre');
     expect(logoOf('http://example.org/logo.png')).toBeUndefined();
     expect(logoOf('https://example.org/page')).toBeUndefined();
     expect(logoOf('')).toBeUndefined();

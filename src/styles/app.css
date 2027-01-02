@@ -5344,6 +5344,12 @@ textarea {
   object-fit: contain;
 }
 
+/* Logo blanc ou très clair : plaque bleu nuit, avec un liseré pour la détacher du fond. */
+.race-logo.race-logo-dark {
+  background: #071c3f;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
 .race-logo-sm {
   width: 30px;
   height: 30px;

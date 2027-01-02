@@ -242,7 +242,9 @@ function isImageUrl(value: string): boolean {
 
 /** Logo : image servie en https (une image en http serait bloquée par le navigateur), SVG accepté. */
 function isLogoUrl(value: string): boolean {
-  return /^https:/i.test(value) && (isImageUrl(value) || /\.svg$/i.test(value.split('?')[0]));
+  // La fin « #fond-sombre » (logo blanc à poser sur une plaque bleu nuit) ne fait pas partie de l'adresse de l'image.
+  const url = value.split('#')[0];
+  return /^https:/i.test(url) && (isImageUrl(url) || /\.svg$/i.test(url.split('?')[0]));
 }
 
 function mostCommon(values: string[]): string {
