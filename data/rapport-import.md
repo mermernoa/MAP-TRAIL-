@@ -1,11 +1,11 @@
 # Rapport d’import de la base des courses
 
-Import du 01/01/2027 14:36:17 depuis export CSV de la feuille.
+Import du 02/01/2027 13:09:08 depuis export CSV de la feuille.
 
-- 4768 lignes lues, 4530 publiées (statuts Validé, Prêt, En ligne), non publiées : 181 « À vérifier », 57 « Annulée ».
+- 4780 lignes lues, 4530 publiées (statuts Validé, Prêt, En ligne), non publiées : 193 « À vérifier », 57 « Annulée ».
 - 1772 événements et 4530 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
-- 301 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 207 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
+- 298 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 205 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
 ## Lignes ignorées (0)
 
@@ -68,7 +68,7 @@ Aucune.
 - **EVT896** Trail des Poères : Doublon probable de EVT1373 (Marcelcave, 2027-04-04 ; ici Marcelcave, 2027-04-04) : garder une seule des deux.
 - **EVT1492** Trail du Veydrac : Doublon probable de EVT1016 (Villeveyrac, 2027-04-17 ; ici Villeveyrac, 2027-04-17) : garder une seule des deux.
 
-## Dates à confirmer déplacées (207)
+## Dates à confirmer déplacées (205)
 
 La feuille reprend le jour et le mois de l’édition précédente avec l’année suivante, ce qui décale le jour de la semaine (dimanche 9 novembre 2025 → lundi 9 novembre 2026). Le site affiche la date au même jour de la semaine que l’édition précédente. Reportez la vraie date dans la feuille dès qu’elle est annoncée.
 
@@ -168,9 +168,7 @@ La feuille reprend le jour et le mois de l’édition précédente avec l’ann�
 | **EVT575** Cross des loups | dimanche 3 janvier 2027 | samedi 2 janvier 2027 |
 | **EVT586** Otantik trail | mardi 5 janvier 2027 | dimanche 3 janvier 2027 |
 | **EVT623** El volo sprint & chocolat | mardi 12 janvier 2027 | dimanche 10 janvier 2027 |
-| **EVT632** La montagneuse | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
 | **EVT653** Rimbaud city trail | dimanche 17 janvier 2027 | samedi 16 janvier 2027 |
-| **EVT655** Lum'Yerres | lundi 18 janvier 2027 | dimanche 17 janvier 2027 |
 | **EVT674** Trail Nocturne de Gelos | lundi 18 janvier 2027 | dimanche 17 janvier 2027 |
 | **EVT678** Sur les traces du GR9 | mardi 19 janvier 2027 | dimanche 17 janvier 2027 |
 | **EVT696** TBZ Trail de Baziège Survivor | dimanche 24 janvier 2027 | samedi 23 janvier 2027 |
