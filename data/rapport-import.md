@@ -1,9 +1,9 @@
 # Rapport d’import de la base des courses
 
-Import du 02/01/2027 14:44:50 depuis export CSV de la feuille.
+Import du 02/01/2027 15:12:58 depuis export CSV de la feuille.
 
-- 4786 lignes lues, 4536 publiées (statuts Validé, Prêt, En ligne), non publiées : 193 « À vérifier », 57 « Annulée ».
-- 1774 événements et 4536 parcours sur le site.
+- 4792 lignes lues, 4542 publiées (statuts Validé, Prêt, En ligne), non publiées : 193 « À vérifier », 57 « Annulée ».
+- 1775 événements et 4542 parcours sur le site.
 - 0 prix saisis en centimes (ex. 1 200,00 € pour 12 €) corrigés à l’import : à rectifier dans la feuille.
 - 298 événements à date « à confirmer » (affichés « Date prévisionnelle »), dont 205 ramenés au jour de la semaine de l’édition précédente (liste ci-dessous).
 
@@ -11,7 +11,7 @@ Import du 02/01/2027 14:44:50 depuis export CSV de la feuille.
 
 Aucune.
 
-## À vérifier (54)
+## À vérifier (56)
 
 - **EVT001** La Foulée des Monts d'Ain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT002** Val'Oween Trail : Photo : vignette de recherche Google, à remplacer par le lien de l’image d’origine (photo ignorée).
@@ -63,6 +63,8 @@ Aucune.
 - **EVT1266** La TransPyreneA - 100% Basque : Dates étalées sur 17 jours (du 01/08/2027 au 18/08/2027) : date de fin ou dates des parcours à vérifier.
 - **EVT1343** Trail de l'Antenne de Mayet : Photo : le lien ouvre une page web, pas une image (photo ignorée).
 - **EVT1344** LB Trail Urbain : Photo : le lien ouvre une page web, pas une image (photo ignorée).
+- **EVT1878-C** Ultra Trail des 3 Ponts (UT3P) : Latitude ou longitude manquante.
+- **EVT1878-D** Ultra Trail des 3 Ponts (UT3P) : Latitude ou longitude manquante.
 - **EVT1697** Trail de la Madone : Coordonnées à 417 km des autres courses du département « Jura (39) » (50.21444, 3.96153) : vérifier la commune et le département.
 - **EVT241** Maloya trail : Doublon probable de EVT240 (Sainte-Rose, 2026-11-11 ; ici Saint-Philippe, 2026-11-11) : garder une seule des deux.
 - **EVT896** Trail des Poères : Doublon probable de EVT1373 (Marcelcave, 2027-04-04 ; ici Marcelcave, 2027-04-04) : garder une seule des deux.
